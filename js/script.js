@@ -172,6 +172,40 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+
+  // ------------------------------------------------------------------------
+  // Client Solutions (14) Category Filter
+  // ------------------------------------------------------------------------
+  const clientFilterBtns = document.querySelectorAll('.client-filter-btn');
+  const clientCards = document.querySelectorAll('.client-solution-card');
+
+  if (clientFilterBtns.length > 0 && clientCards.length > 0) {
+    clientFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        clientFilterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-client-filter');
+
+        clientCards.forEach(card => {
+          const cats = (card.getAttribute('data-client-cat') || '').split(' ');
+          if (filter === 'all' || cats.includes(filter)) {
+            card.style.display = 'flex';
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(12px)';
+            setTimeout(() => {
+              card.style.transition = 'opacity 0.35s ease, transform 0.35s ease';
+              card.style.opacity = '1';
+              card.style.transform = 'translateY(0)';
+            }, 30);
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  }
+
   // ------------------------------------------------------------------------
   // 1. DOM Element References
   // ------------------------------------------------------------------------
@@ -202,6 +236,126 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Comprehensive Project Data Dictionary
   // ------------------------------------------------------------------------
   const projectDatabase = {
+    'thermal-biller': {
+      title: 'Nayaruvi Thermal Biller',
+      category: 'Client Solution | Hardware Logic',
+      role: 'Frontend Logic & Print Engineering',
+      description: 'A specialized logistics web app designed for 58mm thermal printers. Features automatic Net Weight calculation (Full vs Empty), live receipt preview, and exact CSS print queries.',
+      keyPoints: ['Engineered pixel-perfect CSS `@media print` rules specifically calibrated for 58mm narrow thermal roll paper.', 'Built automatic tare and gross weight mathematics (Full Weight minus Empty Tare = Net Payload) with instant validation.', 'Created live on-screen receipt visualizer providing an identical preview of the physical thermal output prior to printing.', 'Zero driver installation required: works seamlessly across standard USB and Bluetooth thermal receipt printers via browser print APIs.'],
+      tags: ['JavaScript', 'CSS Print Media', 'Thermal Logic', 'DOM Manipulation'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'medilong-system': {
+      title: 'MediLong — Hospital System',
+      category: 'Client Solution | Health Systems',
+      role: 'Full Stack Developer & Founder',
+      description: 'A comprehensive hospital management ecosystem including Admin, Doctor, Patient, and Reception portals. Supports token systems, ambulances, billing, and pharmacy.',
+      keyPoints: ['Engineered multi-role hospital ecosystem supporting 4 dedicated portals: Admin, Doctor, Patient, and Reception.', 'Built live outpatient token queue system with screen display and instant SMS/token updates.', 'Integrated billing, laboratory test dispatch, pharmaceutical stock monitoring, and emergency ambulance routing.', 'Designed HIPAA-conscious database structures ensuring patient medical history confidentiality.'],
+      tags: ['PHP', 'MySQL', 'JavaScript', 'Portals'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'skill-vault': {
+      title: 'Skill Vault — Job Search Portal',
+      category: 'Client Solution | HR & Careers',
+      role: 'Full Stack Developer',
+      description: 'Built the architecture and user interface for an interactive job search portal with clean listings, applicant management, and advanced candidate filtering.',
+      keyPoints: ['Engineered candidate search portal with dynamic multi-facet filtering (location, salary range, experience, tech stack).', 'Designed clean employer dashboard to post job requisitions, review incoming resumes, and update applicant statuses.', 'Implemented responsive candidate application flows with instant resume upload and confirmation notifications.', 'Optimized for high-speed search and mobile responsiveness across all devices.'],
+      tags: ['HTML', 'CSS', 'JavaScript', 'Backend API'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'nayaruvi-tune': {
+      title: 'Nayaruvi Tune — Premium Music Platform',
+      category: 'Client Solution | Media & Streaming',
+      role: 'Frontend & Cloud Audio Integrator',
+      description: 'A sophisticated, ad-free music streaming companion designed for seamless listening. Features an immersive interface, background playback, and cloud audio syncing.',
+      keyPoints: ['Architected modern dark-mode music streaming player with album artwork rendering and audio visualization waves.', 'Engineered background audio playback capabilities with media session API integration (lock screen controls).', 'Implemented cloud audio playlist syncing and offline caching via Progressive Web App technology.', 'Guaranteed 100% ad-free, distraction-free acoustic experience with lossless streaming.'],
+      tags: ['Cloud Audio', 'Ad-Free', 'Background Play', 'PWA'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'ngo-donation': {
+      title: 'NGO Food Donation Platform',
+      category: 'Client Solution | Social Impact',
+      role: 'Full Stack Developer',
+      description: 'Developed a web platform connecting hotels and caterers with local NGOs to efficiently reduce food wastage and manage distribution logistics.',
+      keyPoints: ['Created double-sided marketplace matching commercial food donors (banquet halls, caterers) with verified local hunger relief NGOs.', 'Built real-time surplus notification engine that alerts nearby NGOs when perishable food becomes available.', 'Implemented logistical tracking of food pickup, quantity metrics, and automated Excel reporting for audit transparency.', 'Helped redirect hundreds of meals to underprivileged communities through efficient routing.'],
+      tags: ['PHP', 'MySQL', 'HTML/CSS/JS', 'Excel Export'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'cloud9-pastries': {
+      title: 'Cloud9 Pastries — Ordering Platform',
+      category: 'Client Solution | E-Commerce',
+      role: 'Full Stack Developer',
+      description: 'Designed & developed a secure, mobile-first e-commerce and ordering platform for a local bakery, complete with a payment gateway integration and direct cart management.',
+      keyPoints: ['Crafted a visually appetizing, responsive mobile-first digital storefront with category filtering and custom cake customization.', 'Implemented client-side persistent cart management that remembers user selections across browser tabs and sessions.', 'Integrated secure checkout workflow with order tracking and direct WhatsApp order confirmation dispatch.', 'Optimized for fast mobile ordering with smooth animations and touch ergonomics.'],
+      tags: ['HTML', 'CSS', 'JavaScript', 'E-commerce API'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'the-cafe': {
+      title: 'The Cafe — Java Quiz Platform',
+      category: 'Client Solution | EdTech',
+      role: 'Backend & Logic Developer',
+      description: 'Developed a dynamic, interactive quiz platform focused on Advanced Java OOP concepts. Features real-time scoring, progress tracking, and secure user authentication.',
+      keyPoints: ['Architected backend quiz engine using Java Spring Boot with clean separation of services, repositories, and controllers.', 'Implemented secure user authentication and role-based access for students and test administrators.', 'Designed real-time evaluation logic that grades code snippets and algorithmic outputs instantly.', 'Built relational PostgreSQL schema for question banks, randomized test sessions, and historical scorecards.'],
+      tags: ['Java', 'Spring Boot', 'Thymeleaf', 'PostgreSQL'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'arogya-mind': {
+      title: 'Arogya Mind — AI Wellness Companion',
+      category: 'Client Solution | HealthTech',
+      role: 'Lead Full Stack & AI Integrator',
+      description: 'A sophisticated mobile-first Progressive Web App (PWA) using local storage for privacy, featuring AI-powered wellness tracking, mood analysis, and habit formation tools.',
+      keyPoints: ["Engineered privacy-first client-side architecture using Local Storage so sensitive wellness logs never leave the user's device without consent.", 'Integrated intelligent sentiment analysis algorithms to identify mood patterns, emotional triggers, and wellness trajectories.', 'Built as a full Progressive Web App (PWA) installable on Android and iOS homescreens with offline capability.', 'Designed interactive daily habit streaks, guided breathing timers, and personalized mental wellness nudges.'],
+      tags: ['JavaScript', 'Local Storage', 'PWA', 'Sentiment Analysis'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'objectid-pro': {
+      title: 'ObjectID Pro — US Inventory System',
+      category: 'Client Solution | Logistics & Hardware',
+      role: 'Lead Full Stack Developer',
+      description: 'A professional-grade inventory and product identification system with product tagging, live QR/Barcode scanning, automatic code generation, and full API integration designed for US warehouses.',
+      keyPoints: ['Integrated ZXing optical scanning library for high-speed camera-based barcode and QR reading on mobile and rugged warehouse tablets.', 'Engineered automatic code generation algorithms creating unique SKU identifiers conforming to standard supply chain formats.', 'Designed full REST API integration enabling real-time stock sync with external logistics databases.', 'Built lightweight, zero-latency front-end interface optimized for fast-paced warehouse fulfillment.'],
+      tags: ['HTML5', 'JavaScript', 'ZXing Scanner', 'QRCode.js'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'school-rank-card': {
+      title: 'Automated School Rank Card Generator',
+      category: 'Client Solution | Academic Automation',
+      role: 'Software Automation Engineer',
+      description: 'An Excel-based academic management solution developed using our own software for private schools. Automatically generates student rank cards from spreadsheet data, simplifying marks processing, student ranking, and report card preparation while reducing manual effort.',
+      keyPoints: ['Developed automated mathematical formula engine to compute class averages, subject medians, and class percentiles.', 'Automated rank generation logic that resolves grade ties according to institutional academic rules.', 'Engineered printable, professional student report card templates that dynamically populate student data and teacher remarks.', 'Reduced report card preparation time from days of manual data entry to a single automated batch process.', 'Implemented error detection rules that highlight missing marks or anomalous scores prior to generation.'],
+      tags: ['Microsoft Excel', 'Excel Formulas', 'Automated Rank Calculation', 'Student Performance Analytics', 'Report Card Generation'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'friends-shop': {
+      title: 'Friends Shop – Inventory & Profit Analytics',
+      category: 'Client Solution | Retail & Analytics',
+      role: 'Full Stack & Automation Developer',
+      description: 'A smart web-based shop management application for stationery and footwear businesses. Features inventory tracking, barcode scanning, sales monitoring, automated profit and loss calculations, interactive dashboards, employee salary management, and daily profit notifications via Telegram.',
+      keyPoints: ['Built live barcode and QR code scanner module for rapid point-of-sale checkout and inventory stock-in.', 'Automated real-time profit and loss calculations based on wholesale cost versus selling price margins.', 'Integrated Telegram Bot API to dispatch automated end-of-day sales summaries and revenue alerts directly to the shop owner.', 'Designed interactive Chart.js dashboards displaying top-selling SKUs, seasonal trends, and low-stock alerts.', 'Included employee shift tracking, daily wage calculations, and expense reconciliation.'],
+      tags: ['Python & Flask', 'HTML5 & CSS3', 'JavaScript', 'Chart.js', 'Barcode & QR Scanner', 'Telegram Bot API'],
+      github: '#',
+      hasCaseStudy: false
+    },
+    'tekpower-challan': {
+      title: 'Tekpower Energy Solutions – Delivery Challan App',
+      category: 'Client Solution | Logistics & Automation',
+      role: 'Full Stack & Workflow Automation Developer',
+      description: 'A custom cloud-enabled application designed for preparing, managing, and tracking industrial delivery challans. Enables customizable document formats, rapid PDF export, centralized records, and secure team-wide access via shared links to streamline logistics and dispatch operations.',
+      keyPoints: ['Engineered custom digital challan builder supporting multi-item electrical hardware, serial numbers, and dispatch signatures.', 'Integrated instantaneous high-resolution PDF generation with automated challan numbering and date stamps.', 'Designed shared link access allowing warehouse coordinators and delivery drivers to view verified challans on mobile devices.', 'Centralized document archive with fast search, customer filtering, and delivery status tracking.', 'Eliminated manual paper errors and accelerated logistics dispatch turnaround by over 60%.'],
+      tags: ['Document Automation', 'Custom Challan Formats', 'Shared Link Access', 'Cloud Database', 'Workflow Optimization'],
+      github: '#',
+      hasCaseStudy: false
+    },
     'plotchoice': {
       title: 'PlotChoice — Commercial Real Estate Discovery',
       category: 'Client Project | Real Estate & SaaS',
