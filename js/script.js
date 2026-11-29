@@ -202,6 +202,40 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Comprehensive Project Data Dictionary
   // ------------------------------------------------------------------------
   const projectDatabase = {
+    'plotchoice': {
+      title: 'PlotChoice — Commercial Real Estate Discovery',
+      category: 'Client Project | Real Estate & SaaS',
+      role: 'Lead Full-Stack Developer & Architect',
+      description: 'A custom commercial real estate discovery platform engineered for client operations, integrating interactive property listings, verified developer portfolios, interactive map locators, and automated customer inquiry capture with mobile-first responsiveness.',
+      keyPoints: [
+        'Engineered responsive property search with multi-tier filters (budget, location, amenities, property type).',
+        'Built dedicated developer showcase pages with project timelines, verified approvals, and layout brochures.',
+        'Designed touch-friendly mobile navigation with bottom sheets and fast inquiry lead forms.',
+        'Structured modular database schema for property listings, agent assignments, and customer inquiries.',
+        'Optimized page assets and responsive images for sub-second mobile page loads.'
+      ],
+      tags: ['Client Delivery', 'Full-Stack', 'Real Estate SaaS', 'Mobile UX', 'Lead Automation', 'Cloud DBMS'],
+      github: '#',
+      hasCaseStudy: true,
+      caseStudyUrl: 'plotchoice.html'
+    },
+    'rel-group': {
+      title: 'REL Group — Quotation Management Enterprise Software',
+      category: 'Client Project | Enterprise Workflow & Automation',
+      role: 'Enterprise Software Developer',
+      description: 'A bespoke enterprise quotation and billing automation platform custom-built for REL Group to streamline industrial quotation generation, margin calculations, and instant branded PDF export for commercial clients.',
+      keyPoints: [
+        'Automated complex multi-tier industrial quotation workflows, eliminating manual calculation errors.',
+        'Engineered automated tax (GST), margin markup, and quantity discount pricing logic.',
+        'Integrated instantaneous client-ready PDF invoice and quotation document generation.',
+        'Implemented client and vendor history tracking for rapid quote retrieval and status monitoring.'
+      ],
+      tags: ['Client Delivery', 'Enterprise Software', 'Workflow Automation', 'PDF Engine', 'Industrial Billing'],
+      github: '#',
+      hasCaseStudy: true,
+      caseStudyUrl: 'projects.html'
+    },
+
         'pcos-research': {
       title: 'AI-Assisted PCOS Research and Risk Assessment',
       category: 'Academic Inquiry & Healthcare AI',
