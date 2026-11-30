@@ -1633,60 +1633,171 @@
          ====================================================================== -->
     <section class="section-wrapper skills-section" id="skills">
       <div class="container">
-        <h2 class="section-title-retro">My Skills</h2>
+        <div class="skills-header-wrap">
+          <span class="badge-tag">
+            <i class="fa-solid fa-layer-group"></i>
+            Technical Stack
+          </span>
+          <h2 class="section-title-retro" style="margin-bottom: 0.25rem; margin-top: 0.65rem;">My Skills</h2>
+          <p class="skills-subtitle-retro">
+            Full-stack engineering, AI systems, and modern cloud tools honed across academic research and commercial client builds.
+          </p>
+        </div>
 
-        <div class="skills-retro-grid">
-          <!-- Col 1: AI & Data -->
-          <div class="skills-retro-col">
-            <h3 class="retro-col-title">AI &amp; Data</h3>
-            <ul class="retro-skills-list">
-              <li>AI ML</li>
-              <li>Python</li>
-              <li>Machine Learning</li>
-              <li>Data Science</li>
-              <li>Prompt Engineering</li>
-              <li>SQL &amp; DBMS</li>
-            </ul>
+        <!-- Mobile-First Interactive Category Filter Tabs -->
+        <div class="skills-filter-tabs" role="tablist" aria-label="Skill Categories">
+          <button type="button" class="skill-tab-btn active" data-skill-filter="all" role="tab" aria-selected="true">
+            <i class="fa-solid fa-grip"></i> All Skills
+          </button>
+          <button type="button" class="skill-tab-btn" data-skill-filter="ai-data" role="tab" aria-selected="false">
+            <i class="fa-solid fa-brain"></i> AI &amp; Data
+          </button>
+          <button type="button" class="skill-tab-btn" data-skill-filter="frontend" role="tab" aria-selected="false">
+            <i class="fa-solid fa-laptop-code"></i> Frontend
+          </button>
+          <button type="button" class="skill-tab-btn" data-skill-filter="backend" role="tab" aria-selected="false">
+            <i class="fa-solid fa-server"></i> Backend
+          </button>
+          <button type="button" class="skill-tab-btn" data-skill-filter="tools-cloud" role="tab" aria-selected="false">
+            <i class="fa-solid fa-cloud"></i> Tools &amp; Cloud
+          </button>
+        </div>
+
+        <!-- 4 Animation-Filled Skill Cards -->
+        <div class="skills-animated-grid" id="skillsAnimatedGrid">
+          
+          <!-- Card 1: AI & Data -->
+          <div class="skill-anim-card" data-skill-cat="ai-data">
+            <div class="skill-card-top">
+              <div class="skill-card-title-group">
+                <div class="skill-card-icon-pod"><i class="fa-solid fa-brain"></i></div>
+                <h3 class="skill-card-heading">AI &amp; Data Science</h3>
+              </div>
+              <span class="skill-card-count">6 Core Skills</span>
+            </div>
+            <div class="skill-bars-list">
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Python &amp; Data Pipelines</span><span class="skill-bar-pct">94%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="94"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Machine Learning &amp; AI</span><span class="skill-bar-pct">90%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="90"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Prompt Engineering &amp; LLMs</span><span class="skill-bar-pct">92%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="92"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">SQL &amp; Database Analytics</span><span class="skill-bar-pct">89%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="89"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Computer Vision &amp; OpenCV</span><span class="skill-bar-pct">85%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="85"></div></div>
+              </div>
+            </div>
           </div>
 
-          <!-- Col 2: Frontend -->
-          <div class="skills-retro-col">
-            <h3 class="retro-col-title">Frontend</h3>
-            <ul class="retro-skills-list">
-              <li>React.js</li>
-              <li>Next.js</li>
-              <li>JavaScript (ES6+)</li>
-              <li>HTML5 &amp; CSS3</li>
-              <li>Tailwind CSS</li>
-              <li>Web Design (UI/UX)</li>
-            </ul>
+          <!-- Card 2: Frontend -->
+          <div class="skill-anim-card" data-skill-cat="frontend">
+            <div class="skill-card-top">
+              <div class="skill-card-title-group">
+                <div class="skill-card-icon-pod"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3 class="skill-card-heading">Frontend &amp; Mobile UI</h3>
+              </div>
+              <span class="skill-card-count">5 Core Skills</span>
+            </div>
+            <div class="skill-bars-list">
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">HTML5, CSS3 &amp; Responsive Grid</span><span class="skill-bar-pct">96%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="96"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">JavaScript (ES6+) &amp; DOM</span><span class="skill-bar-pct">93%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="93"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">React.js &amp; Next.js</span><span class="skill-bar-pct">88%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="88"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Tailwind CSS &amp; Design Systems</span><span class="skill-bar-pct">92%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="92"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Mobile-First PWAs &amp; UX</span><span class="skill-bar-pct">94%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="94"></div></div>
+              </div>
+            </div>
           </div>
 
-          <!-- Col 3: Backend -->
-          <div class="skills-retro-col">
-            <h3 class="retro-col-title">Backend</h3>
-            <ul class="retro-skills-list">
-              <li>Node.js</li>
-              <li>Express.js</li>
-              <li>Django</li>
-              <li>REST APIs</li>
-              <li>Flask</li>
-              <li>MySQL / PostgreSQL</li>
-            </ul>
+          <!-- Card 3: Backend -->
+          <div class="skill-anim-card" data-skill-cat="backend">
+            <div class="skill-card-top">
+              <div class="skill-card-title-group">
+                <div class="skill-card-icon-pod"><i class="fa-solid fa-server"></i></div>
+                <h3 class="skill-card-heading">Backend &amp; APIs</h3>
+              </div>
+              <span class="skill-card-count">5 Core Skills</span>
+            </div>
+            <div class="skill-bars-list">
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Node.js &amp; Express.js</span><span class="skill-bar-pct">90%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="90"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Python Flask &amp; Django</span><span class="skill-bar-pct">88%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="88"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">RESTful API Architecture</span><span class="skill-bar-pct">92%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="92"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">MySQL &amp; PostgreSQL</span><span class="skill-bar-pct">89%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="89"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">PHP &amp; Java Spring Boot</span><span class="skill-bar-pct">84%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="84"></div></div>
+              </div>
+            </div>
           </div>
 
-          <!-- Col 4: Tools & Cloud -->
-          <div class="skills-retro-col">
-            <h3 class="retro-col-title">Tools &amp; Cloud</h3>
-            <ul class="retro-skills-list">
-              <li>Git</li>
-              <li>GitHub</li>
-              <li>Docker</li>
-              <li>Figma</li>
-              <li>VS Code</li>
-              <li>AWS &amp; Cloud</li>
-            </ul>
+          <!-- Card 4: Tools & Cloud -->
+          <div class="skill-anim-card" data-skill-cat="tools-cloud">
+            <div class="skill-card-top">
+              <div class="skill-card-title-group">
+                <div class="skill-card-icon-pod"><i class="fa-solid fa-cloud"></i></div>
+                <h3 class="skill-card-heading">Tools, Bots &amp; Cloud</h3>
+              </div>
+              <span class="skill-card-count">5 Core Skills</span>
+            </div>
+            <div class="skill-bars-list">
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Git &amp; GitHub Workflows</span><span class="skill-bar-pct">95%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="95"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Telegram Bots &amp; Automation</span><span class="skill-bar-pct">91%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="91"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Firebase &amp; Cloud Hosting</span><span class="skill-bar-pct">88%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="88"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Figma &amp; Stitch Prototyping</span><span class="skill-bar-pct">89%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="89"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Docker &amp; AWS Essentials</span><span class="skill-bar-pct">82%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-level="82"></div></div>
+              </div>
+            </div>
           </div>
+
         </div>
       </div>
     </section>

@@ -1329,4 +1329,81 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+
+
+  // ------------------------------------------------------------------------
+  // Animation-Filled "My Skills" Progress Bars & Mobile Category Filter
+  // ------------------------------------------------------------------------
+  const skillsSection = document.getElementById('skills');
+  const skillFills = document.querySelectorAll('.skill-bar-fill');
+  const skillTabBtns = document.querySelectorAll('.skill-tab-btn');
+  const skillAnimCards = document.querySelectorAll('.skill-anim-card');
+
+  function animateSkillBars(container = document) {
+    const fills = container.querySelectorAll('.skill-bar-fill');
+    fills.forEach((bar, idx) => {
+      const target = bar.getAttribute('data-level') || '0';
+      setTimeout(() => {
+        bar.style.width = `${target}%`;
+      }, 80 + idx * 45);
+    });
+  }
+
+  if (skillsSection && skillFills.length > 0) {
+    if ('IntersectionObserver' in window) {
+      const skillObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateSkillBars(skillsSection);
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      skillObserver.observe(skillsSection);
+    } else {
+      animateSkillBars(skillsSection);
+    }
+  }
+
+  if (skillTabBtns.length > 0 && skillAnimCards.length > 0) {
+    skillTabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        skillTabBtns.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+
+        const filter = btn.getAttribute('data-skill-filter');
+
+        skillAnimCards.forEach(card => {
+          const cat = card.getAttribute('data-skill-cat');
+          if (filter === 'all' || cat === filter) {
+            card.style.display = 'block';
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(14px)';
+            // Reset bar widths briefly to replay fill animation!
+            card.querySelectorAll('.skill-bar-fill').forEach(b => {
+              b.style.transition = 'none';
+              b.style.width = '0%';
+            });
+
+            setTimeout(() => {
+              card.style.transition = 'opacity 0.35s ease, transform 0.35s ease';
+              card.style.opacity = '1';
+              card.style.transform = 'translateY(0)';
+              card.querySelectorAll('.skill-bar-fill').forEach(b => {
+                b.style.transition = 'width 1s cubic-bezier(0.22, 1, 0.36, 1)';
+              });
+              animateSkillBars(card);
+            }, 30);
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  }
+
 });
