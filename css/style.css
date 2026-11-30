@@ -7655,3 +7655,97 @@ body {
     padding: 2rem 1.35rem;
   }
 }
+
+
+
+/* ==========================================================================
+   REWORKED FLOATING CAPSULE NAVBAR & UNIFIED EXPLORE DROPDOWN
+   ========================================================================== */
+.nav-container {
+  max-width: 1040px !important;
+  padding: 0.45rem 0.75rem 0.45rem 0.65rem !important;
+  gap: 1rem;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem !important;
+  flex-wrap: nowrap !important;
+}
+
+.nav-menu .nav-link,
+.nav-menu .nav-dropdown-btn {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #FAF6ED !important;
+  font-family: var(--font-heading) !important;
+  font-size: 0.86rem !important;
+  font-weight: 600 !important;
+  padding: 0.45rem 0.8rem !important;
+  border-radius: 9999px !important;
+  white-space: nowrap !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.4rem !important;
+  transition: all 0.2s ease !important;
+  cursor: pointer;
+}
+
+.nav-menu .nav-link:hover,
+.nav-menu .nav-dropdown-btn:hover,
+.nav-dropdown-wrap:hover .nav-dropdown-btn,
+.nav-dropdown-wrap.active .nav-dropdown-btn {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #E08E3B !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.nav-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.dot-emerald {
+  background-color: #10B981 !important;
+  box-shadow: 0 0 6px rgba(16, 185, 129, 0.7);
+}
+
+.dot-mustard {
+  background-color: #E08E3B !important;
+  box-shadow: 0 0 6px rgba(224, 142, 59, 0.7);
+}
+
+.nav-dropdown-menu {
+  background: #FAF6ED !important;
+  border: 1px solid rgba(34, 43, 30, 0.12) !important;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22) !important;
+  border-radius: 18px !important;
+}
+
+.nav-dropdown-menu .dropdown-header {
+  color: #586153 !important;
+}
+
+.nav-dropdown-menu .dropdown-item {
+  border-radius: 12px !important;
+}
+
+.nav-dropdown-menu .dropdown-item:hover {
+  background: #F4EEE2 !important;
+}
+
+.nav-dropdown-menu .item-title {
+  color: #222B1E !important;
+}
+
+.nav-actions .desktop-only-btn {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
