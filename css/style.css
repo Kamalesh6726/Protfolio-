@@ -7479,3 +7479,23 @@ body {
 .site-preloader {
   background-color: #FAF6ED !important;
 }
+
+
+
+/* Circular KG Portrait Logo inside Dark Capsule Navbar */
+.nav-brand-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  padding: 2px;
+  object-fit: contain;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  display: block;
+}
+
+.nav-brand-logo:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 16px rgba(224, 142, 59, 0.4);
+}
