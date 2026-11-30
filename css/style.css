@@ -8033,3 +8033,20 @@ body {
     height: 7px;
   }
 }
+
+
+
+/* Sub-page Top Spacing for Floating Capsule Navbar */
+.detail-hero,
+.proj-hero,
+.ai-eco-hero {
+  padding-top: 7.5rem !important;
+}
+
+@media screen and (max-width: 860px) {
+  .detail-hero,
+  .proj-hero,
+  .ai-eco-hero {
+    padding-top: 5.5rem !important;
+  }
+}
