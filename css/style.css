@@ -6309,3 +6309,981 @@ body.preloader-locked {
     padding: 0.45rem 0.95rem;
   }
 }
+
+
+
+/* ==========================================================================
+   WARM EDITORIAL & RETRO-EARTHY THEME OVERRIDE (MATCHING USER MOCKUP)
+   Colors:
+   - Cream Canvas: #FAF6ED / #F5EEDB
+   - Deep Olive Forest Dark: #222B1E
+   - Warm Camel Tan: #A9937E
+   - Warm Mustard Gold: #E08E3B / #D97706
+   ========================================================================== */
+
+:root {
+  --primary: #E08E3B;
+  --primary-hover: #C97A2B;
+  --secondary: #222B1E;
+  --secondary-hover: #161C13;
+  --accent-mustard: #E08E3B;
+  --bg-cream: #FAF6ED;
+  --bg-cream-card: #F4EEE2;
+  --bg-dark-forest: #222B1E;
+  --bg-camel: #A9937E;
+  --text-main: #1D231A;
+  --text-secondary: #586153;
+  --text-muted: #858F80;
+  --text-cream: #FAF6ED;
+}
+
+body {
+  background-color: var(--bg-cream) !important;
+  color: var(--text-main) !important;
+}
+
+/* --------------------------------------------------------------------------
+   1. FLOATING DARK PILL NAVBAR (MATCHING MOCKUP)
+   -------------------------------------------------------------------------- */
+.navbar {
+  position: fixed;
+  top: 1.25rem;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: transparent !important;
+  border-bottom: none !important;
+  display: flex;
+  justify-content: center;
+  padding: 0 1.25rem;
+  pointer-events: none;
+  height: auto;
+}
+
+.nav-container {
+  pointer-events: auto;
+  max-width: 960px;
+  width: 100%;
+  background: #222B1E !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 9999px !important;
+  padding: 0.5rem 0.85rem 0.5rem 0.75rem !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2), 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(12px);
+}
+
+.nav-brand-k {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #FAF6ED;
+  color: #222B1E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.15rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease;
+  text-decoration: none;
+}
+
+.nav-brand-k:hover {
+  transform: scale(1.08);
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nav-menu .nav-link {
+  color: #FAF6ED !important;
+  font-size: 0.86rem !important;
+  font-weight: 600 !important;
+  padding: 0.4rem 0.75rem !important;
+  border-radius: 9999px !important;
+  transition: all 0.2s ease !important;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nav-menu .nav-link:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #E08E3B !important;
+}
+
+.nav-menu .nav-pill-btn {
+  background: transparent !important;
+  border: none !important;
+}
+
+.nav-actions .desktop-only-btn {
+  background: #FAF6ED !important;
+  color: #222B1E !important;
+  border-radius: 9999px !important;
+  padding: 0.42rem 1.15rem !important;
+  font-size: 0.84rem !important;
+  font-weight: 700 !important;
+  border: none !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12) !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: all 0.2s ease !important;
+}
+
+.nav-actions .desktop-only-btn:hover {
+  background: #E08E3B !important;
+  color: #FFFFFF !important;
+  transform: translateY(-1px);
+}
+
+.mobile-toggle-btn {
+  color: #FAF6ED !important;
+}
+
+@media screen and (max-width: 860px) {
+  .navbar {
+    top: 0;
+    padding: 0;
+    height: 64px;
+    background: #222B1E !important;
+  }
+  .nav-container {
+    border-radius: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 1rem !important;
+    height: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. HERO SECTION (EDITORIAL CREAM WITH CUTOUT & ORBIT PILLS)
+   -------------------------------------------------------------------------- */
+.hero-section {
+  background-color: var(--bg-cream) !important;
+  padding: 8rem 0 3.5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-greeting-sub {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #222B1E;
+  margin-bottom: 0.35rem;
+}
+
+.hero-name-editorial {
+  font-family: var(--font-heading);
+  font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+  font-weight: 800;
+  color: #222B1E;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.highlight-mustard {
+  color: #E08E3B !important;
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+}
+
+.hero-role-line {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #222B1E;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+.hero-bio-editorial {
+  font-size: 0.95rem;
+  line-height: 1.68;
+  color: #4A5344;
+  max-width: 580px;
+  margin-bottom: 2rem;
+}
+
+/* Buttons */
+.btn-mustard-pill {
+  background: #E08E3B !important;
+  color: #FFFFFF !important;
+  border-radius: 9999px !important;
+  padding: 0.65rem 1.65rem !important;
+  font-weight: 700 !important;
+  font-size: 0.92rem !important;
+  border: 1px solid #E08E3B !important;
+  box-shadow: 0 4px 14px rgba(224, 142, 59, 0.3) !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none !important;
+  transition: all 0.25s ease !important;
+}
+
+.btn-mustard-pill:hover {
+  background: #C97A2B !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(224, 142, 59, 0.45) !important;
+  color: #FFFFFF !important;
+}
+
+.btn-white-pill {
+  background: #FAF6ED !important;
+  color: #222B1E !important;
+  border-radius: 9999px !important;
+  padding: 0.65rem 1.65rem !important;
+  font-weight: 700 !important;
+  font-size: 0.92rem !important;
+  border: 1.5px solid #222B1E !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none !important;
+  transition: all 0.25s ease !important;
+}
+
+.btn-white-pill:hover {
+  background: #222B1E !important;
+  color: #FAF6ED !important;
+  transform: translateY(-2px);
+}
+
+.hero-buttons-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 2rem;
+}
+
+/* Social Strip */
+.hero-social-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.hero-social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: transparent;
+  color: #222B1E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.hero-social-btn:hover {
+  color: #E08E3B;
+  transform: scale(1.15);
+}
+
+/* Right Cutout Stage & Floating Pills */
+.hero-visual-pod {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-portrait-stage {
+  position: relative;
+  width: 320px;
+  max-width: 100%;
+}
+
+.hero-cutout-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 12px 28px rgba(34, 43, 30, 0.12));
+}
+
+.hero-orbit-pill {
+  position: absolute;
+  padding: 0.4rem 1.15rem;
+  border-radius: 9999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  user-select: none;
+  z-index: 5;
+}
+
+.pill-ai-ml {
+  top: 15%;
+  left: -20px;
+  background: #E08E3B;
+  color: #FFFFFF;
+}
+
+.pill-python {
+  top: 18%;
+  right: -20px;
+  background: #E08E3B;
+  color: #FFFFFF;
+}
+
+.pill-fullstack {
+  bottom: 22%;
+  left: -25px;
+  background: #222B1E;
+  color: #FAF6ED;
+}
+
+.pill-react {
+  bottom: 20%;
+  right: -20px;
+  background: #222B1E;
+  color: #FAF6ED;
+}
+
+.top-right-doodle {
+  position: absolute;
+  top: -15px;
+  right: 15px;
+  width: 50px;
+  height: 35px;
+  z-index: 4;
+}
+
+.bottom-doodle {
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 25px;
+}
+
+@media screen and (max-width: 768px) {
+  .hero-section {
+    padding: 5.5rem 0 2.5rem 0;
+  }
+  .hero-portrait-stage {
+    width: 260px;
+    margin-top: 2rem;
+  }
+  .pill-ai-ml { left: -5px; }
+  .pill-python { right: -5px; }
+  .pill-fullstack { left: -5px; }
+  .pill-react { right: -5px; }
+}
+
+/* --------------------------------------------------------------------------
+   3. MARQUEE TICKER TAPE RIBBON
+   -------------------------------------------------------------------------- */
+.marquee-ribbon {
+  width: 100%;
+  background: #222B1E;
+  color: #FAF6ED;
+  padding: 0.95rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  user-select: none;
+}
+
+.marquee-track {
+  display: inline-flex;
+  gap: 2.5rem;
+  animation: marqueeRoll 28s linear infinite;
+}
+
+.marquee-track span {
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.marquee-star {
+  color: #E08E3B;
+  font-size: 0.85rem;
+}
+
+@keyframes marqueeRoll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+/* --------------------------------------------------------------------------
+   4. "WHO IS KAMALESH?" (ABOUT ME) SECTION
+   -------------------------------------------------------------------------- */
+.who-section {
+  background-color: var(--bg-cream) !important;
+  padding: 4.5rem 0;
+}
+
+.who-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 3.5rem;
+}
+
+.who-card-visual {
+  background: #222B1E;
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 16px 40px rgba(34, 43, 30, 0.16);
+  min-height: 240px;
+}
+
+.who-code-pod {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #E08E3B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.who-card-heading {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #FAF6ED;
+  margin: 0;
+}
+
+.who-pill-badge {
+  position: absolute;
+  padding: 0.35rem 0.95rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.top-left-pill {
+  top: -12px;
+  left: 15px;
+  background: #059669;
+  color: #FFFFFF;
+}
+
+.bottom-right-pill {
+  bottom: -12px;
+  right: 15px;
+  background: #E08E3B;
+  color: #FFFFFF;
+}
+
+.who-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  color: #222B1E;
+  margin-bottom: 1rem;
+}
+
+.who-bio {
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: #4A5344;
+  margin-bottom: 1.75rem;
+}
+
+/* 4 Feature Columns Row */
+.who-features-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(34, 43, 30, 0.1);
+}
+
+.who-feature-col {
+  background: #FFFFFF;
+  border: 1px solid rgba(34, 43, 30, 0.08);
+  border-radius: 16px;
+  padding: 1.25rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease;
+}
+
+.who-feature-col:hover {
+  transform: translateY(-2px);
+  border-color: #E08E3B;
+}
+
+.who-col-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #222B1E;
+  margin-bottom: 0.25rem;
+}
+
+.who-col-sub {
+  font-size: 0.8rem;
+  color: #64748B;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 860px) {
+  .who-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .who-features-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. "MY SKILLS" SECTION (CLEAN 4-COLUMN CARDS)
+   -------------------------------------------------------------------------- */
+.skills-section {
+  background-color: var(--bg-cream) !important;
+  padding: 4.5rem 0;
+}
+
+.section-title-retro {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 3.8vw, 2.6rem);
+  font-weight: 800;
+  color: #222B1E;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.skills-retro-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.75rem;
+}
+
+.skills-retro-col {
+  background: #FFFFFF;
+  border: 1px solid rgba(34, 43, 30, 0.08);
+  border-radius: 20px;
+  padding: 1.85rem 1.5rem;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
+  transition: all 0.25s ease;
+}
+
+.skills-retro-col:hover {
+  border-color: #E08E3B;
+  box-shadow: 0 12px 28px rgba(224, 142, 59, 0.1);
+  transform: translateY(-3px);
+}
+
+.retro-col-title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #222B1E;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #E08E3B;
+}
+
+.retro-skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.retro-skills-list li {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4A5344;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.retro-skills-list li::before {
+  content: '•';
+  color: #E08E3B;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+@media screen and (max-width: 900px) {
+  .skills-retro-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .skills-retro-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. "EDUCATION & EXPERIENCE" (CAMEL TAN / KHAKI SECTION)
+   -------------------------------------------------------------------------- */
+.edu-exp-retro-section {
+  background-color: #A9937E !important;
+  padding: 5rem 0;
+  color: #FFFFFF;
+}
+
+.edu-exp-retro-section .section-title-retro {
+  color: #FFFFFF;
+}
+
+.edu-exp-retro-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.edu-exp-retro-card {
+  background: #FFFFFF;
+  border-radius: 18px;
+  padding: 1.5rem 1.25rem;
+  color: #222B1E;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.edu-exp-retro-card:hover {
+  transform: translateY(-3px);
+}
+
+.retro-card-role {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 800;
+  color: #222B1E;
+  margin-bottom: 0.35rem;
+  line-height: 1.3;
+}
+
+.retro-card-inst {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #E08E3B;
+  margin-bottom: 0.25rem;
+}
+
+.retro-card-date {
+  font-size: 0.78rem;
+  color: #64748B;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 900px) {
+  .edu-exp-retro-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .edu-exp-retro-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   7. "FEATURE PROJECTS" SECTION (DEEP DARK FOREST BACKGROUND #222B1E)
+   -------------------------------------------------------------------------- */
+.projects-section-retro {
+  background-color: #222B1E !important;
+  padding: 5rem 0;
+  color: #FAF6ED;
+}
+
+.projects-section-retro .section-title-retro {
+  color: #FAF6ED;
+}
+
+.projects-retro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.75rem;
+  margin-bottom: 3rem;
+}
+
+.project-retro-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.28s ease;
+  color: #222B1E;
+}
+
+.project-retro-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.project-retro-thumb-box {
+  height: 170px;
+  background: #F1F5F9;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-retro-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.project-retro-card:hover .project-retro-thumb {
+  transform: scale(1.04);
+}
+
+.project-retro-content {
+  padding: 1.35rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.project-retro-title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #222B1E;
+  margin-bottom: 0.65rem;
+}
+
+.project-retro-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 1.1rem;
+}
+
+.project-retro-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  background: #F4EEE2;
+  color: #E08E3B;
+}
+
+.project-retro-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.project-retro-link {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #222B1E;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: color 0.2s ease;
+}
+
+.project-retro-link:hover {
+  color: #E08E3B;
+}
+
+/* --------------------------------------------------------------------------
+   8. "CLIENT FEEDBACK" TESTIMONIALS SECTION (DEEP DARK FOREST)
+   -------------------------------------------------------------------------- */
+.client-feedback-section {
+  background-color: #222B1E;
+  padding: 4.5rem 0;
+  color: #FAF6ED;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.client-feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.feedback-retro-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 2rem 1.85rem;
+  position: relative;
+  transition: transform 0.25s ease;
+}
+
+.feedback-retro-card:hover {
+  transform: translateY(-2px);
+  border-color: #E08E3B;
+}
+
+.feedback-quote-mark {
+  font-family: Georgia, serif;
+  font-size: 2.5rem;
+  color: #E08E3B;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.feedback-text {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #E2E8F0;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.feedback-author-name {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #FAF6ED;
+}
+
+.feedback-author-role {
+  font-size: 0.8rem;
+  color: #E08E3B;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 768px) {
+  .client-feedback-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   9. "WORK WITH ME" (CONTACT SECTION)
+   -------------------------------------------------------------------------- */
+.work-with-me-section {
+  background-color: var(--bg-cream) !important;
+  padding: 5rem 0;
+}
+
+.work-with-me-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border: 1px solid rgba(34, 43, 30, 0.08);
+  border-radius: 24px;
+  padding: 2.75rem 2.25rem;
+  box-shadow: 0 16px 40px rgba(34, 43, 30, 0.06);
+  position: relative;
+}
+
+.contact-sparkle {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 24px;
+  height: 24px;
+}
+
+.retro-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.retro-input {
+  width: 100%;
+  padding: 0.85rem 1.15rem;
+  border-radius: 12px;
+  border: 1.5px solid #E2E8F0;
+  background: #F8FAFC;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: #1E293B;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.retro-input:focus {
+  border-color: #E08E3B;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 4px rgba(224, 142, 59, 0.12);
+}
+
+.btn-submit-retro {
+  width: 100%;
+  justify-content: center;
+  padding: 0.85rem !important;
+  font-size: 0.95rem !important;
+}
+
+/* --------------------------------------------------------------------------
+   10. RETRO FOOTER
+   -------------------------------------------------------------------------- */
+.retro-footer {
+  background: #222B1E;
+  color: #FAF6ED;
+  padding: 2.25rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.retro-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.retro-footer-nav a {
+  color: #FAF6ED;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.retro-footer-nav a:hover {
+  color: #E08E3B;
+}
+
+.retro-footer-copy {
+  font-size: 0.8rem;
+  color: #858F80;
+}

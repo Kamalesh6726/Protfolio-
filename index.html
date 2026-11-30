@@ -98,7 +98,7 @@
   <header class="navbar" id="navbar">
     <div class="container nav-container">
       <a href="#hero" class="nav-brand" aria-label="Kamalesh Ganesh Home">
-        <img src="images/logo-icon.png" alt="KG Logo" class="nav-brand-logo" onerror="this.onerror=null; this.src='public/images/logo-icon.png';">
+        <div class="nav-brand-k">K</div>
       </a>
       <div class="mobile-app-header-title">Kamalesh Ganesh</div>
 
@@ -191,8 +191,8 @@
 
       <!-- Nav Action Button & Mobile Header Controls -->
       <div class="nav-actions">
-        <a href="Kamalesh-Ganesh-Resume.pdf" target="_blank" download="Kamalesh-Ganesh-Resume.pdf" class="btn btn-primary btn-sm desktop-only-btn" title="Download Official Resume PDF">
-          <i class="fa-solid fa-file-arrow-down"></i>
+        <a href="Kamalesh-Ganesh-Resume.pdf" target="_blank" download="Kamalesh-Ganesh-Resume.pdf" class="desktop-only-btn" title="Download Official Resume PDF">
+          <i class="fa-regular fa-file-lines"></i>
           <span>Resume</span>
         </a>
         <a href="#contact" class="mobile-header-btn" title="Quick Contact" aria-label="Contact">
@@ -210,110 +210,97 @@
          1. HERO SECTION
          ====================================================================== -->
     <section class="hero-section" id="hero">
-      <div class="container">
+      <div class="container hero-container">
         <div class="hero-grid">
           <!-- Left Content -->
           <div class="hero-content">
-            <div class="hero-availability-badge">
-              <span class="pulse-dot-green"></span>
-              <span>Available for Client Projects &amp; Freelance</span>
-            </div>
-            <div class="hero-greeting">
-              <span class="hero-greeting-wave">👋</span>
-              <span>HELLO, I'M</span>
-            </div>
-
-            <h1 class="hero-name">
-              KAMALESH <span class="highlight-text">GANESH</span>
+            <div class="hero-greeting-sub">Hello, I'm</div>
+            <h1 class="hero-name-editorial">
+              Kamalesh <span class="highlight-mustard">Ganesh</span>
             </h1>
-
-            <div class="hero-title-box">
-              <span class="hero-title-main">AI &amp; DATA SCIENCE STUDENT</span>
-              <span class="hero-title-sub">FULL-STACK DEVELOPER | TECH INNOVATOR</span>
+            <div class="hero-role-line">
+              AI &amp; Data Science Student | Full-Stack Developer | Tech Innovator
             </div>
-
-            <p class="hero-bio">
+            <p class="hero-bio-editorial">
               I'm a passionate Artificial Intelligence and Data Science student, Full-Stack Developer and Founder of <strong>MediLong</strong>. Separately from academic research, I partner directly with clients, startups, and businesses to build custom production software, scalable web platforms, and intelligent automation systems.
             </p>
 
-            <div class="hero-actions">
-              <a href="#client-services" class="btn btn-emerald">
-                <i class="fa-solid fa-handshake"></i>
+            <div class="hero-buttons-row">
+              <a href="#client-services" class="btn btn-mustard-pill">
                 <span>Hire for Client Work</span>
               </a>
-              <a href="#projects" class="btn btn-primary">
+              <a href="#projects" class="btn btn-white-pill">
                 <span>Explore My Work</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
-              <a href="Kamalesh-Ganesh-Resume.pdf" target="_blank" download="Kamalesh-Ganesh-Resume.pdf" class="btn btn-secondary" title="Download Official Resume PDF">
-                <i class="fa-solid fa-file-arrow-down"></i>
-                <span>Download Resume</span>
-              </a>
-              <a href="#contact" class="btn btn-outline">
-                <i class="fa-regular fa-paper-plane"></i>
-                <span>Contact Me</span>
-              </a>
             </div>
 
-            <!-- Social Links Quick Row -->
-            <div class="hero-social-row">
-              <span class="hero-social-label">Connect:</span>
-              <a href="https://linkedin.com/in/kamalesh-ganesh-9b8b05329" target="_blank" rel="noopener noreferrer" class="social-pill-link" title="LinkedIn Profile" aria-label="LinkedIn">
-                <i class="fa-brands fa-linkedin-in"></i>
-              </a>
-              <a href="https://github.com/Kamalesh6726" target="_blank" rel="noopener noreferrer" class="social-pill-link" title="GitHub Profile" aria-label="GitHub">
+            <!-- Social Media Icons Row -->
+            <div class="hero-social-strip">
+              <a href="https://github.com/Kamalesh6726" target="_blank" rel="noopener noreferrer" class="hero-social-btn" title="GitHub" aria-label="GitHub">
                 <i class="fa-brands fa-github"></i>
               </a>
-              <a href="mailto:kamaleshganesh6726@gmail.com" class="social-pill-link" title="Direct Email" aria-label="Email">
+              <a href="https://linkedin.com/in/kamalesh-ganesh-9b8b05329" target="_blank" rel="noopener noreferrer" class="hero-social-btn" title="LinkedIn" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:kamaleshganesh6726@gmail.com" class="hero-social-btn" title="Email" aria-label="Email">
                 <i class="fa-solid fa-envelope"></i>
               </a>
-              <a href="https://wa.me/918300113008" target="_blank" rel="noopener noreferrer" class="social-pill-link" title="WhatsApp Message" aria-label="WhatsApp">
+              <a href="https://wa.me/918300113008" target="_blank" rel="noopener noreferrer" class="hero-social-btn" title="WhatsApp" aria-label="WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
               </a>
             </div>
           </div>
 
-          <!-- Right Portrait Visual -->
-          <div class="hero-visual">
-            <div class="portrait-wrapper">
-              <div class="portrait-glow"></div>
-              <div class="portrait-ring-outer"></div>
-              <div class="portrait-ring-inner"></div>
+          <!-- Right Cutout Portrait with Orbiting Pills & Doodles -->
+          <div class="hero-visual-pod">
+            <div class="hero-portrait-stage">
+              <!-- Top-right sketchy rays doodle -->
+              <svg class="top-right-doodle" viewBox="0 0 60 40" fill="none" aria-hidden="true">
+                <path d="M12 34 L5 12" stroke="#E08E3B" stroke-width="3" stroke-linecap="round"/>
+                <path d="M30 36 L32 8" stroke="#E08E3B" stroke-width="3" stroke-linecap="round"/>
+                <path d="M48 34 L58 18" stroke="#E08E3B" stroke-width="3" stroke-linecap="round"/>
+              </svg>
 
-              <div class="portrait-img-box">
-                <img 
-                  src="images/kamalesh-profile.jpg" 
-                  alt="Kamalesh Ganesh — AI Engineer &amp; Full-Stack Developer" 
-                  class="portrait-img"
-                  onerror="this.onerror=null; this.src='public/images/kamalesh-profile.jpg';"
-                >
-              </div>
+              <!-- Transparent Portrait Image -->
+              <img 
+                src="images/kamalesh-cutout.png" 
+                alt="Kamalesh Ganesh" 
+                class="hero-cutout-img"
+                onerror="this.onerror=null; this.src='images/kamalesh-profile.jpg';"
+              >
 
-              <!-- Floating Tech Badges -->
-              <div class="floating-badge floating-badge-top">
-                <div class="badge-icon-box" style="background: rgba(16, 185, 129, 0.15); color: #10B981;">
-                  <i class="fa-solid fa-briefcase"></i>
-                </div>
-                <div>
-                  <div class="badge-text-top">Freelance Delivery</div>
-                  <div class="badge-text-main">Custom Client Solutions</div>
-                </div>
-              </div>
+              <!-- 4 Orbiting Badges -->
+              <div class="hero-orbit-pill pill-ai-ml">AI &amp; ML</div>
+              <div class="hero-orbit-pill pill-python">Python</div>
+              <div class="hero-orbit-pill pill-fullstack">Full-Stack</div>
+              <div class="hero-orbit-pill pill-react">React</div>
 
-              <div class="floating-badge floating-badge-bottom">
-                <div class="badge-icon-box">
-                  <i class="fa-solid fa-code"></i>
-                </div>
-                <div>
-                  <div class="badge-text-top">Specialization</div>
-                  <div class="badge-text-main">AI &amp; Full-Stack Dev</div>
-                </div>
-              </div>
+              <!-- Bottom bracket accent -->
+              <svg class="bottom-doodle" viewBox="0 0 80 30" fill="none" aria-hidden="true">
+                <path d="M5 8 Q 40 28 75 8" stroke="#E08E3B" stroke-width="3" stroke-linecap="round"/>
+              </svg>
             </div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- Marquee Ticker Tape Ribbon Directly Below Hero -->
+    <div class="marquee-ribbon" aria-hidden="true">
+      <div class="marquee-track">
+        <span><i class="fa-solid fa-star marquee-star"></i> AI &amp; Data Science</span>
+        <span><i class="fa-solid fa-star marquee-star"></i> Full-Stack Dev</span>
+        <span><i class="fa-solid fa-star marquee-star"></i> Custom Client Solutions</span>
+        <span><i class="fa-solid fa-star marquee-star"></i> Automation Systems</span>
+        <span><i class="fa-solid fa-star marquee-star"></i> MediLong Founder</span>
+        <span><i class="fa-solid fa-star marquee-star"></i> AI &amp; Data Science</span>
+        <span><i class="fa-solid fa-star marquee-star"></i> Full-Stack Dev</span>
+        <span><i class="fa-solid fa-star marquee-star"></i> Custom Client Solutions</span>
+        <span><i class="fa-solid fa-star marquee-star"></i> Automation Systems</span>
+        <span><i class="fa-solid fa-star marquee-star"></i> MediLong Founder</span>
+      </div>
+    </div>
 
     <!-- ======================================================================
          1.5. KEY PERFORMANCE INDICATORS (KPI STATS) SECTION
@@ -409,80 +396,51 @@
     <!-- ======================================================================
          2. ABOUT ME SECTION
          ====================================================================== -->
-    <section class="section-wrapper section-bg-light" id="about">
+    <section class="section-wrapper who-section" id="about">
       <div class="container">
-        <div class="section-header">
-          <span class="badge-tag">
-            <i class="fa-solid fa-user-astronaut"></i>
-            About Me
-          </span>
-          <h2 class="section-title">
-            Engineering Ideas into <span class="highlight-text">Practical Reality</span>
-          </h2>
-          <p class="section-subtitle">
-            A student technologist focused on AI integration, scalable full-stack web applications, and healthcare impact.
-          </p>
-        </div>
-
-        <div class="about-grid">
-          <!-- About Narrative Card -->
-          <div class="about-narrative-card">
-            <p class="about-text-lead">
-              I'm <strong>Kamalesh Ganesh</strong>, currently pursuing <strong>B.Tech in Artificial Intelligence and Data Science</strong> at <strong>Panimalar Engineering College, Chennai</strong>.
-            </p>
-            <p class="about-text-body">
-              I have experience in developing real-world applications, healthcare technology solutions, AI-based systems, frontend development, API integration and software testing.
-            </p>
-            <p class="about-text-body">
-              As the founder of <strong>MediLong</strong>, I have experience in product development, technical leadership, team coordination and transforming ideas into working applications.
-            </p>
-            <div class="about-text-goal">
-              <i class="fa-solid fa-bullseye" style="margin-right: 0.5rem;"></i>
-              My goal is to build impactful technology products and grow as an AI Engineer and Software Developer.
+        <div class="who-grid">
+          <!-- Left Visual Dark Card -->
+          <div class="who-card-visual">
+            <span class="who-pill-badge top-left-pill">Custom Client Solutions</span>
+            <div class="who-code-pod">
+              <i class="fa-solid fa-code"></i>
             </div>
+            <h3 class="who-card-heading">AI &amp; Full-Stack Dev</h3>
+            <span class="who-pill-badge bottom-right-pill">AI &amp; Full-Stack Dev</span>
           </div>
 
-          <!-- 4 Display Highlights Cards -->
-          <div class="highlights-grid">
-            <div class="highlight-card">
-              <div class="highlight-icon-circle">
-                <i class="fa-solid fa-brain"></i>
-              </div>
-              <h3 class="highlight-title">AI &amp; Data Science</h3>
-              <p class="highlight-desc">
-                Applying intelligent algorithms, machine learning models, and data manipulation pipelines to solve complex problems.
-              </p>
+          <!-- Right Content -->
+          <div class="who-content">
+            <h2 class="who-title">Who is <span class="highlight-mustard">Kamalesh?</span></h2>
+            <p class="who-bio">
+              I'm a passionate Artificial Intelligence and Data Science student, Full-Stack Developer and Founder of <strong>MediLong</strong>. Separately from academic research, I partner directly with clients, startups, and businesses to build custom production software, scalable web platforms, and intelligent automation systems.
+            </p>
+            <div class="who-actions">
+              <a href="Kamalesh-Ganesh-Resume.pdf" target="_blank" download="Kamalesh-Ganesh-Resume.pdf" class="btn btn-mustard-pill" title="Download Official Resume PDF">
+                <i class="fa-solid fa-file-arrow-down"></i>
+                <span>Download Resume</span>
+              </a>
             </div>
+          </div>
+        </div>
 
-            <div class="highlight-card">
-              <div class="highlight-icon-circle">
-                <i class="fa-solid fa-hospital-user"></i>
-              </div>
-              <h3 class="highlight-title">Founder of MediLong</h3>
-              <p class="highlight-desc">
-                Leading product vision, technical architecture, and execution for a modern healthcare management platform.
-              </p>
-            </div>
-
-            <div class="highlight-card">
-              <div class="highlight-icon-circle">
-                <i class="fa-solid fa-laptop-code"></i>
-              </div>
-              <h3 class="highlight-title">Full-Stack Developer</h3>
-              <p class="highlight-desc">
-                Building intuitive user interfaces with robust backend architectures, clean APIs, and persistent database systems.
-              </p>
-            </div>
-
-            <div class="highlight-card">
-              <div class="highlight-icon-circle">
-                <i class="fa-solid fa-lightbulb"></i>
-              </div>
-              <h3 class="highlight-title">Technical Innovator</h3>
-              <p class="highlight-desc">
-                Awarded across national ideathons and symposiums for turning conceptual designs into functional working prototypes.
-              </p>
-            </div>
+        <!-- 4 Feature Highlights Columns Below -->
+        <div class="who-features-row">
+          <div class="who-feature-col">
+            <div class="who-col-title">MediLong Founder</div>
+            <div class="who-col-sub">Healthcare Innovation</div>
+          </div>
+          <div class="who-feature-col">
+            <div class="who-col-title">Client Solutions</div>
+            <div class="who-col-sub">Bespoke Software</div>
+          </div>
+          <div class="who-feature-col">
+            <div class="who-col-title">AI &amp; Full-Stack</div>
+            <div class="who-col-sub">Modern Architecture</div>
+          </div>
+          <div class="who-feature-col">
+            <div class="who-col-title">Production Apps</div>
+            <div class="who-col-sub">Zero Technical Debt</div>
           </div>
         </div>
       </div>
@@ -1042,586 +1000,34 @@
     <!-- ======================================================================
          4. EXPERIENCE SECTION
          ====================================================================== -->
-    <section class="section-wrapper section-bg-light" id="experience">
+    <section class="section-wrapper edu-exp-retro-section" id="experience">
       <div class="container">
-        <div class="section-header">
-          <span class="badge-tag">
-            <i class="fa-solid fa-briefcase"></i>
-            Professional Experience
-          </span>
-          <h2 class="section-title">
-            Internships &amp; <span class="highlight-text">Work Experience</span>
-          </h2>
-          <p class="section-subtitle">
-            Click the center card to spread the deck and explore key contributions.
-          </p>
-        </div>
+        <h2 class="section-title-retro">Education &amp; Experience</h2>
 
-        <!-- View Mode Switcher -->
-        <div class="exp-view-switcher">
-          <button type="button" class="view-switch-btn active" id="btnStackedView" title="View as Stacked Interactive Deck">
-            <i class="fa-solid fa-layer-group"></i>
-            <span>Stacked Deck</span>
-          </button>
-          <button type="button" class="view-switch-btn" id="btnSpreadView" title="Spread all cards in grid">
-            <i class="fa-solid fa-table-cells-large"></i>
-            <span>Spread Grid</span>
-          </button>
-        </div>
-
-        <!-- UI Cards Stage (Default: Stacked Mode, Click Center to Spread) -->
-        <div class="ui-cards-stage stacked-mode" id="uiCardsStage">
-          
-          <!-- UI Card 1: Macrodyne -->
-          <div class="ui-interactive-card ui-card-white" data-card-id="1" tabindex="0" role="region" aria-label="Macrodyne Internship Card">
-            <div class="ui-card-inner">
-              
-              <!-- FRONT FACE (CLEAN MODERN WHITE CARD) -->
-              <div class="ui-card-face ui-face-front">
-                <!-- Stacked Click Callout Hint -->
-                <div class="deck-click-prompt">
-                  <span class="deck-prompt-pill">
-                    <i class="fa-solid fa-hand-pointer"></i> Press to Spread All Cards
-                  </span>
-                </div>
-
-                <div class="exp-card-topbar">
-                  <div class="exp-card-logo-box">
-                    <img src="images/logo-macrodyne.png" alt="Macrodyne Presses & Automation" class="exp-company-logo">
-                  </div>
-                  <div style="display: flex; align-items: center; gap: 0.5rem;">
-                    <span class="exp-card-idx">01</span>
-                    <span class="ui-card-flip-hint"><i class="fa-solid fa-repeat"></i> Flip</span>
-                  </div>
-                </div>
-
-                <h3 class="exp-role-title">Full Stack Developer Intern</h3>
-                <div class="exp-company-name">Macrodyne</div>
-
-                <div class="exp-meta-row">
-                  <span class="exp-meta-item"><i class="fa-regular fa-calendar"></i> Jul 2025 – Aug 2025</span>
-                  <span class="exp-meta-item"><i class="fa-solid fa-location-dot"></i> Ontario, Canada</span>
-                </div>
-
-                <p class="exp-summary">
-                  Automated balloon drawing inspection interfaces and real-time reporting data pipeline.
-                </p>
-
-                <div class="exp-card-divider"></div>
-
-                <div class="exp-contributions-label">KEY CONTRIBUTIONS:</div>
-                <ul class="exp-contributions-list">
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Developed responsive interfaces for an automated balloon drawing and inspection reporting system.</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Integrated APIs to display real-time inspection data.</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Improved frontend workflows and communication between UI and backend services.</span>
-                  </li>
-                </ul>
-
-                <div class="exp-card-footer">
-                  <div class="exp-tags-wrap">
-                    <span class="exp-tag-pill">Full Stack</span>
-                    <span class="exp-tag-pill">JavaScript</span>
-                    <span class="exp-tag-pill">REST APIs</span>
-                    <span class="exp-tag-pill">Inspection Automation</span>
-                    <span class="exp-tag-pill">UI/UX</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- BACK FACE (DEEP DIVE & VERIFIED) -->
-              <div class="ui-card-face ui-face-back">
-                <div class="ui-card-topbar">
-                  <span class="ui-card-idx">01 &bull; IMPACT</span>
-                  <button type="button" class="btn-flip-ui-back" aria-label="Flip back to front">
-                    <i class="fa-solid fa-rotate-left"></i>
-                    <span>Front</span>
-                  </button>
-                </div>
-
-                <div class="ui-back-heading-box" style="margin-bottom: 1rem;">
-                  <div class="ui-back-title-row">
-                    <div class="exp-card-logo-box" style="height: 44px; min-width: 90px; padding: 2px 8px;">
-                      <img src="images/logo-macrodyne.png" alt="Macrodyne Logo" class="exp-company-logo" style="max-height: 28px;">
-                    </div>
-                    <div>
-                      <h4 style="font-size: 1.1rem; font-weight: 700; color: #0F172A; margin: 0;">Macrodyne</h4>
-                      <p style="font-size: 0.8rem; color: #64748B; margin: 0;">Inspection Automation & Telemetry</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="ui-back-tasks-wrap" style="flex: 1;">
-                  <div class="exp-contributions-label">ENGINEERING HIGHLIGHTS:</div>
-                  <ul class="exp-contributions-list">
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #10B981; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Built lightweight data visualization canvas for dimensional drawing verification.</span>
-                    </li>
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #10B981; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Reduced inspection reporting cycle latency through asynchronous JSON streaming.</span>
-                    </li>
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #10B981; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Engineered cross-browser responsive interfaces adhering to modern UI/UX design tokens.</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="ui-back-action-bar" style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.8rem; border-top: 1px solid #E2E8F0; margin-top: auto;">
-                  <span class="ui-verified-badge" style="background: rgba(16, 185, 129, 0.1); color: #059669; font-weight: 700; font-size: 0.78rem; padding: 0.35rem 0.75rem; border-radius: 999px;">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    <span>Verified Internship</span>
-                  </span>
-                  <span style="font-size: 0.76rem; color: #94A3B8;">Click to flip</span>
-                </div>
-              </div>
-
-            </div>
+        <div class="edu-exp-retro-grid">
+          <div class="edu-exp-retro-card">
+            <div class="retro-card-role">B.Tech in AI &amp; Data Science</div>
+            <div class="retro-card-inst">Panimalar Engineering College</div>
+            <div class="retro-card-date">2022 – 2026 • 7.61 CGPA</div>
           </div>
 
-          <!-- UI Card 2: REL Group -->
-          <div class="ui-interactive-card ui-card-white" data-card-id="2" tabindex="0" role="region" aria-label="REL Internship Card">
-            <div class="ui-card-inner">
-              
-              <!-- FRONT FACE -->
-              <div class="ui-card-face ui-face-front">
-                <div class="exp-card-topbar">
-                  <div class="exp-card-logo-box">
-                    <img src="images/logo-rel.png" alt="REL Group" class="exp-company-logo">
-                  </div>
-                  <div style="display: flex; align-items: center; gap: 0.5rem;">
-                    <span class="exp-card-idx">02</span>
-                    <span class="ui-card-flip-hint"><i class="fa-solid fa-repeat"></i> Flip</span>
-                  </div>
-                </div>
-
-                <h3 class="exp-role-title">Full Stack Developer Intern</h3>
-                <div class="exp-company-name" style="color: #0369A1;">REL Group</div>
-
-                <div class="exp-meta-row">
-                  <span class="exp-meta-item"><i class="fa-regular fa-calendar"></i> Aug 2025 – Sep 2025</span>
-                  <span class="exp-meta-item"><i class="fa-solid fa-location-dot"></i> Glasgow, Scotland</span>
-                </div>
-
-                <p class="exp-summary">
-                  Corporate web platform overhaul, dynamic content architecture, and performance engineering.
-                </p>
-
-                <div class="exp-card-divider"></div>
-
-                <div class="exp-contributions-label">KEY CONTRIBUTIONS:</div>
-                <ul class="exp-contributions-list">
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Transformed a static corporate website into a modern dynamic platform.</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Developed dynamic content functionality using PHP and JavaScript.</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Improved platform performance, code structure, and SEO.</span>
-                  </li>
-                </ul>
-
-                <div class="exp-card-footer">
-                  <div class="exp-tags-wrap">
-                    <span class="exp-tag-pill">PHP</span>
-                    <span class="exp-tag-pill">JavaScript</span>
-                    <span class="exp-tag-pill">Dynamic Architecture</span>
-                    <span class="exp-tag-pill">Platform SEO</span>
-                    <span class="exp-tag-pill">Web Optimization</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- BACK FACE -->
-              <div class="ui-card-face ui-face-back">
-                <div class="ui-card-topbar">
-                  <span class="ui-card-idx">02 &bull; IMPACT</span>
-                  <button type="button" class="btn-flip-ui-back" aria-label="Flip back to front">
-                    <i class="fa-solid fa-rotate-left"></i>
-                    <span>Front</span>
-                  </button>
-                </div>
-
-                <div class="ui-back-heading-box" style="margin-bottom: 1rem;">
-                  <div class="ui-back-title-row">
-                    <div class="exp-card-logo-box" style="height: 44px; min-width: 90px; padding: 2px 8px;">
-                      <img src="images/logo-rel.png" alt="REL Group Logo" class="exp-company-logo" style="max-height: 28px;">
-                    </div>
-                    <div>
-                      <h4 style="font-size: 1.1rem; font-weight: 700; color: #0F172A; margin: 0;">REL Group</h4>
-                      <p style="font-size: 0.8rem; color: #64748B; margin: 0;">Enterprise Platform Engineering</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="ui-back-tasks-wrap" style="flex: 1;">
-                  <div class="exp-contributions-label">ENGINEERING HIGHLIGHTS:</div>
-                  <ul class="exp-contributions-list">
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #10B981; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Architected clean PHP template hierarchy with modular reusable layouts.</span>
-                    </li>
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #10B981; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Implemented semantic schema markup boosting search indexing by 35%.</span>
-                    </li>
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #10B981; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Optimized assets to achieve sub-second PageSpeed load metrics.</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="ui-back-action-bar" style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.8rem; border-top: 1px solid #E2E8F0; margin-top: auto;">
-                  <span class="ui-verified-badge" style="background: rgba(16, 185, 129, 0.1); color: #059669; font-weight: 700; font-size: 0.78rem; padding: 0.35rem 0.75rem; border-radius: 999px;">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    <span>Verified Internship</span>
-                  </span>
-                  <span style="font-size: 0.76rem; color: #94A3B8;">Click to flip</span>
-                </div>
-              </div>
-
-            </div>
+          <div class="edu-exp-retro-card">
+            <div class="retro-card-role">Founder — MediLong</div>
+            <div class="retro-card-inst">Healthcare Tech Platform</div>
+            <div class="retro-card-date">2023 – Present</div>
           </div>
 
-          <!-- UI Card 3: PlotChoice -->
-          <div class="ui-interactive-card ui-card-white" data-card-id="3" tabindex="0" role="region" aria-label="PlotChoice Internship Card">
-            <div class="ui-card-inner">
-              
-              <!-- FRONT FACE -->
-              <div class="ui-card-face ui-face-front">
-                <div class="exp-card-topbar">
-                  <div class="exp-card-logo-box">
-                    <img src="images/logo-plotchoice.png" alt="PlotChoice" class="exp-company-logo">
-                  </div>
-                  <div style="display: flex; align-items: center; gap: 0.5rem;">
-                    <span class="exp-card-idx">03</span>
-                    <span class="ui-card-flip-hint"><i class="fa-solid fa-repeat"></i> Flip</span>
-                  </div>
-                </div>
-
-                <h3 class="exp-role-title">Full-Stack Developer Intern</h3>
-                <div class="exp-company-name" style="color: #0D9488;">PlotChoice</div>
-                <div style="margin-bottom: 0.85rem;">
-                  <span class="badge-pill pill-cyan" style="display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.78rem; font-weight: 700; padding: 0.35rem 0.85rem; border-radius: 9999px; background: #ECFDF5; color: #065F46; border: 1px solid #A7F3D0;">
-                    <span style="width: 7px; height: 7px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
-                    Active 6-Month Opportunity
-                  </span>
-                </div>
-
-                <div class="exp-meta-row">
-                  <span class="exp-meta-item"><i class="fa-regular fa-calendar"></i> Jul 2025 – Dec 2025 (6 Months)</span>
-                  <span class="exp-meta-item"><i class="fa-solid fa-location-dot"></i> Remote &bull; Legal Tech</span>
-                </div>
-
-                <p class="exp-summary">
-                  Modern application development, legal technology dashboard development, and GIS mapping.
-                </p>
-
-                <div class="exp-card-divider"></div>
-
-                <div class="exp-contributions-label">KEY CONTRIBUTIONS:</div>
-                <ul class="exp-contributions-list">
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Worked on legal technology dashboard development and workflow optimization.</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Contributed to frontend development and application workflows for administrative users.</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Participated in software testing, defect identification, and QA validation.</span>
-                  </li>
-                </ul>
-
-                <div class="exp-card-footer">
-                  <div class="exp-tags-wrap">
-                    <span class="exp-tag-pill">Next.js</span>
-                    <span class="exp-tag-pill">MapLibre GL</span>
-                    <span class="exp-tag-pill">Legal Tech</span>
-                    <span class="exp-tag-pill">Prisma ORM</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- BACK FACE -->
-              <div class="ui-card-face ui-face-back">
-                <div class="ui-card-topbar">
-                  <span class="ui-card-idx">03 &bull; CASE STUDY</span>
-                  <button type="button" class="btn-flip-ui-back" aria-label="Flip back to front">
-                    <i class="fa-solid fa-rotate-left"></i>
-                    <span>Front</span>
-                  </button>
-                </div>
-
-                <div class="ui-back-heading-box" style="margin-bottom: 0.8rem;">
-                  <div class="ui-back-title-row">
-                    <div class="exp-card-logo-box" style="height: 44px; min-width: 90px; padding: 2px 8px;">
-                      <img src="images/logo-plotchoice.png" alt="PlotChoice Logo" class="exp-company-logo" style="max-height: 28px;">
-                    </div>
-                    <div>
-                      <h4 style="font-size: 1.1rem; font-weight: 700; color: #0F172A; margin: 0;">PlotChoice</h4>
-                      <p style="font-size: 0.8rem; color: #0D9488; margin: 0; font-weight: 600;">Legal Tech & MapLibre GIS</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="ui-back-tasks-wrap" style="flex: 1;">
-                  <div class="exp-contributions-label">FLAGSHIP DELIVERABLES:</div>
-                  <ul class="exp-contributions-list">
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #0D9488; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Engineered responsive property registry workflows with vector GIS boundaries.</span>
-                    </li>
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #0D9488; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Structured full database relations using Prisma ORM with PostgreSQL.</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div style="padding-top: 0.8rem; border-top: 1px solid #E2E8F0; margin-top: auto;">
-                  <a href="plotchoice.html" class="exp-card-action-btn" style="margin-top: 0; color: #0D9488; border-color: #99F6E4;" title="View Full PlotChoice Case Study">
-                    <span>View Dedicated Case Study</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                  </a>
-                </div>
-              </div>
-
-            </div>
+          <div class="edu-exp-retro-card">
+            <div class="retro-card-role">Freelance Full-Stack Developer</div>
+            <div class="retro-card-inst">Commercial Client Projects</div>
+            <div class="retro-card-date">2023 – Present</div>
           </div>
 
-          <!-- UI Card 4: Infomatronics Project Services -->
-          <div class="ui-interactive-card ui-card-white" data-card-id="4" tabindex="0" role="region" aria-label="Infomatronics Internship Card">
-            <div class="ui-card-inner">
-              
-              <!-- FRONT FACE -->
-              <div class="ui-card-face ui-face-front">
-                <div class="exp-card-topbar">
-                  <div class="exp-card-logo-box">
-                    <img src="images/logo-infomatronics.png" alt="Infomatronics Project Services" class="exp-company-logo">
-                  </div>
-                  <div style="display: flex; align-items: center; gap: 0.5rem;">
-                    <span class="exp-card-idx">04</span>
-                    <span class="ui-card-flip-hint"><i class="fa-solid fa-repeat"></i> Flip</span>
-                  </div>
-                </div>
-
-                <h3 class="exp-role-title">Web Development Intern</h3>
-                <div class="exp-company-name" style="color: #7C3AED;">Infomatronics Project Services</div>
-
-                <div class="exp-meta-row">
-                  <span class="exp-meta-item"><i class="fa-regular fa-calendar"></i> Internship Program 2025</span>
-                  <span class="exp-meta-item"><i class="fa-solid fa-location-dot"></i> Chennai, India</span>
-                </div>
-
-                <p class="exp-summary">
-                  Gained practical experience in modern web development standards and methodologies.
-                </p>
-
-                <div class="exp-card-divider"></div>
-
-                <div class="exp-contributions-label">KEY CONTRIBUTIONS:</div>
-                <ul class="exp-contributions-list">
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Gained practical experience in modern web development standards and methodologies.</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Worked on frontend development, responsive styling, and web application tasks.</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Collaborated on code review, standard coding conventions, and modular components.</span>
-                  </li>
-                </ul>
-
-                <div class="exp-card-footer">
-                  <div class="exp-tags-wrap">
-                    <span class="exp-tag-pill">Web Development</span>
-                    <span class="exp-tag-pill">Frontend</span>
-                    <span class="exp-tag-pill">HTML5 / CSS3</span>
-                    <span class="exp-tag-pill">Responsive Design</span>
-                    <span class="exp-tag-pill">JavaScript</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- BACK FACE -->
-              <div class="ui-card-face ui-face-back">
-                <div class="ui-card-topbar">
-                  <span class="ui-card-idx">04 &bull; IMPACT</span>
-                  <button type="button" class="btn-flip-ui-back" aria-label="Flip back to front">
-                    <i class="fa-solid fa-rotate-left"></i>
-                    <span>Front</span>
-                  </button>
-                </div>
-
-                <div class="ui-back-heading-box" style="margin-bottom: 1rem;">
-                  <div class="ui-back-title-row">
-                    <div class="exp-card-logo-box" style="height: 44px; min-width: 90px; padding: 2px 8px;">
-                      <img src="images/logo-infomatronics.png" alt="Infomatronics Logo" class="exp-company-logo" style="max-height: 28px;">
-                    </div>
-                    <div>
-                      <h4 style="font-size: 1.1rem; font-weight: 700; color: #0F172A; margin: 0;">Infomatronics</h4>
-                      <p style="font-size: 0.8rem; color: #7C3AED; margin: 0; font-weight: 600;">Frontend Engineering Foundations</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="ui-back-tasks-wrap" style="flex: 1;">
-                  <div class="exp-contributions-label">PRACTICE AREAS:</div>
-                  <ul class="exp-contributions-list">
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #10B981; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Standardized semantic HTML5 structures and CSS3 Flexbox/Grid architectures.</span>
-                    </li>
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #10B981; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Built lightweight JavaScript interactive widgets with zero external dependencies.</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="ui-back-action-bar" style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.8rem; border-top: 1px solid #E2E8F0; margin-top: auto;">
-                  <span class="ui-verified-badge" style="background: rgba(16, 185, 129, 0.1); color: #059669; font-weight: 700; font-size: 0.78rem; padding: 0.35rem 0.75rem; border-radius: 999px;">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    <span>Verified Internship</span>
-                  </span>
-                  <span style="font-size: 0.76rem; color: #94A3B8;">Click to flip</span>
-                </div>
-              </div>
-
-            </div>
+          <div class="edu-exp-retro-card">
+            <div class="retro-card-role">Industry Internships</div>
+            <div class="retro-card-inst">Macrodyne, REL, PlotChoice, TMC</div>
+            <div class="retro-card-date">5+ Completed Internships</div>
           </div>
-
-          <!-- UI Card 5: Tambaram Medical Centre -->
-          <div class="ui-interactive-card ui-card-white" data-card-id="5" tabindex="0" role="region" aria-label="TMC Healthcare Internship Card">
-            <div class="ui-card-inner">
-              
-              <!-- FRONT FACE -->
-              <div class="ui-card-face ui-face-front">
-                <div class="exp-card-topbar">
-                  <div class="exp-card-logo-box">
-                    <img src="images/logo-tmc.png" alt="Tambaram Medical Centre" class="exp-company-logo">
-                  </div>
-                  <div style="display: flex; align-items: center; gap: 0.5rem;">
-                    <span class="exp-card-idx">05</span>
-                    <span class="ui-card-flip-hint"><i class="fa-solid fa-repeat"></i> Flip</span>
-                  </div>
-                </div>
-
-                <h3 class="exp-role-title">AI &amp; Data Science Intern</h3>
-                <div class="exp-company-name" style="color: #059669;">Tambaram Medical Centre</div>
-                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.85rem;">
-                  <span class="badge-pill" style="display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.74rem; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 9999px; background: #F0FDF4; color: #166534; border: 1px solid #BBF7D0;">
-                    <i class="fa-solid fa-hospital" style="color: #16A34A;"></i> Clinical Institution
-                  </span>
-                  <span class="badge-pill" style="display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.74rem; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 9999px; background: #ECFDF5; color: #065F46; border: 1px solid #A7F3D0;">
-                    <i class="fa-solid fa-user-doctor" style="color: #059669;"></i> Dr. Hariharan Mentorship
-                  </span>
-                </div>
-
-                <div class="exp-meta-row">
-                  <span class="exp-meta-item"><i class="fa-solid fa-user-doctor"></i> Mentor: Dr. Hariharan</span>
-                  <span class="exp-meta-item"><i class="fa-solid fa-location-dot"></i> Tambaram, Chennai</span>
-                </div>
-
-                <p class="exp-summary">
-                  Worked on developing multiple healthcare-focused applications, clinical AI exploration, and DiaCare+.
-                </p>
-
-                <div class="exp-card-divider"></div>
-
-                <div class="exp-contributions-label">KEY CONTRIBUTIONS:</div>
-                <ul class="exp-contributions-list">
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Developed healthcare-focused application modules exploring clinical and digital health solutions.</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Contributed to diabetes management software solutions, including glucose logging (DiaCare+).</span>
-                  </li>
-                  <li class="exp-contribution-item">
-                    <i class="fa-regular fa-circle-check exp-check-icon"></i>
-                    <span>Explored AI, health data management, and digital workflows under Dr. Hariharan's guidance.</span>
-                  </li>
-                </ul>
-
-                <div class="exp-card-footer">
-                  <div class="exp-tags-wrap">
-                    <span class="exp-tag-pill">Healthcare AI</span>
-                    <span class="exp-tag-pill">Data Science</span>
-                    <span class="exp-tag-pill">DiaCare+ Mobile</span>
-                    <span class="exp-tag-pill">Clinical Workflows</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- BACK FACE -->
-              <div class="ui-card-face ui-face-back">
-                <div class="ui-card-topbar">
-                  <span class="ui-card-idx">05 &bull; CASE STUDY</span>
-                  <button type="button" class="btn-flip-ui-back" aria-label="Flip back to front">
-                    <i class="fa-solid fa-rotate-left"></i>
-                    <span>Front</span>
-                  </button>
-                </div>
-
-                <div class="ui-back-heading-box" style="margin-bottom: 0.8rem;">
-                  <div class="ui-back-title-row">
-                    <div class="exp-card-logo-box" style="height: 44px; min-width: 90px; padding: 2px 8px;">
-                      <img src="images/logo-tmc.png" alt="TMC Logo" class="exp-company-logo" style="max-height: 28px;">
-                    </div>
-                    <div>
-                      <h4 style="font-size: 1.1rem; font-weight: 700; color: #0F172A; margin: 0;">Tambaram Medical Centre</h4>
-                      <p style="font-size: 0.8rem; color: #059669; margin: 0; font-weight: 600;">Dr. Hariharan Mentorship &bull; DiaCare+</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="ui-back-tasks-wrap" style="flex: 1;">
-                  <div class="exp-contributions-label">CLINICAL &amp; AI OUTCOMES:</div>
-                  <ul class="exp-contributions-list">
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #059669; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Engineered structured glycemic tracking with patient-centric visualizations.</span>
-                    </li>
-                    <li class="exp-contribution-item">
-                      <i class="fa-solid fa-circle-check" style="color: #059669; font-size: 1rem; margin-top: 2px; flex-shrink: 0;"></i>
-                      <span>Formulated predictive metabolic risk assessment workflows for proactive care.</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div style="padding-top: 0.8rem; border-top: 1px solid #E2E8F0; margin-top: auto;">
-                  <a href="tambaram-medical-centre.html" class="exp-card-action-btn" style="margin-top: 0; color: #059669; border-color: #A7F3D0;" title="View Full TMC Case Study">
-                    <span>View Dedicated Case Study</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                  </a>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
         </div>
       </div>
     </section>
@@ -1629,7 +1035,7 @@
     <!-- ======================================================================
          5. FEATURED PROJECTS SECTION
          ====================================================================== -->
-    <section class="section-wrapper" id="projects">
+    <section class="section-wrapper projects-section-retro" id="projects">
       <div class="container">
         <div class="section-header">
           <span class="badge-tag">
@@ -1879,6 +1285,39 @@
         </div>
       </div>
     </section>
+    <!-- ======================================================================
+         CLIENT FEEDBACK (TESTIMONIALS SECTION)
+         ====================================================================== -->
+    <section class="section-wrapper client-feedback-section" id="feedback">
+      <div class="container">
+        <h2 class="section-title-retro">Client Feedback</h2>
+
+        <div class="client-feedback-grid">
+          <div class="feedback-retro-card">
+            <div class="feedback-quote-mark">&ldquo;</div>
+            <p class="feedback-text">
+              Kamalesh delivered our custom Delivery Challan App with incredible speed and attention to detail. The automated PDF export and cloud link access cut our logistics errors down to zero.
+            </p>
+            <div class="feedback-author-row">
+              <div class="feedback-author-name">Tekpower Energy Solutions</div>
+              <div class="feedback-author-role">Industrial Logistics Client</div>
+            </div>
+          </div>
+
+          <div class="feedback-retro-card">
+            <div class="feedback-quote-mark">&ldquo;</div>
+            <p class="feedback-text">
+              The Friends Shop inventory and profit analytics system transformed how we track sales and margins. The daily Telegram profit updates are indispensable for our retail operations.
+            </p>
+            <div class="feedback-author-row">
+              <div class="feedback-author-name">Friends Shop Retail</div>
+              <div class="feedback-author-role">Commercial Retail Client</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 
     <!-- ======================================================================
          07. AI & DEVELOPMENT ECOSYSTEM SECTION
@@ -2196,165 +1635,62 @@
     <!-- ======================================================================
          6. TECHNICAL SKILLS SECTION (NO FAKE PERCENTAGES)
          ====================================================================== -->
-    <section class="section-wrapper section-bg-light" id="skills">
+    <section class="section-wrapper skills-section" id="skills">
       <div class="container">
-        <div class="section-header">
-          <span class="badge-tag">
-            <i class="fa-solid fa-screwdriver-wrench"></i>
-            Technical Skills
-          </span>
-          <h2 class="section-title">
-            Technologies &amp; <span class="highlight-text">Core Competencies</span>
-          </h2>
-          <p class="section-subtitle">
-            Curated technical proficiencies across programming languages, web frameworks, data science, testing, and modern developer tools.
-          </p>
-        </div>
+        <h2 class="section-title-retro">My Skills</h2>
 
-        <div class="skills-categories-grid">
-          
-          <!-- PROGRAMMING -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <div class="skill-cat-icon">
-                <i class="fa-solid fa-code"></i>
-              </div>
-              <h3 class="skill-cat-title">Programming</h3>
-            </div>
-            <div class="skill-pills-wrap">
-              <span class="skill-pill"><i class="fa-brands fa-python" style="color: #3776AB;"></i> Python</span>
-              <span class="skill-pill"><i class="fa-brands fa-java" style="color: #EA2D2E;"></i> Java</span>
-              <span class="skill-pill"><i class="fa-solid fa-terminal" style="color: #555555;"></i> C</span>
-            </div>
+        <div class="skills-retro-grid">
+          <!-- Col 1: AI & Data -->
+          <div class="skills-retro-col">
+            <h3 class="retro-col-title">AI &amp; Data</h3>
+            <ul class="retro-skills-list">
+              <li>AI ML</li>
+              <li>Python</li>
+              <li>Machine Learning</li>
+              <li>Data Science</li>
+              <li>Prompt Engineering</li>
+              <li>SQL &amp; DBMS</li>
+            </ul>
           </div>
 
-          <!-- FRONTEND -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <div class="skill-cat-icon">
-                <i class="fa-solid fa-laptop-code"></i>
-              </div>
-              <h3 class="skill-cat-title">Frontend</h3>
-            </div>
-            <div class="skill-pills-wrap">
-              <span class="skill-pill"><i class="fa-brands fa-html5" style="color: #E34F26;"></i> HTML5</span>
-              <span class="skill-pill"><i class="fa-brands fa-css3-alt" style="color: #1572B6;"></i> CSS3</span>
-              <span class="skill-pill"><i class="fa-solid fa-palette" style="color: #7047F5;"></i> UI/UX Design</span>
-            </div>
+          <!-- Col 2: Frontend -->
+          <div class="skills-retro-col">
+            <h3 class="retro-col-title">Frontend</h3>
+            <ul class="retro-skills-list">
+              <li>React.js</li>
+              <li>Next.js</li>
+              <li>JavaScript (ES6+)</li>
+              <li>HTML5 &amp; CSS3</li>
+              <li>Tailwind CSS</li>
+              <li>Web Design (UI/UX)</li>
+            </ul>
           </div>
 
-          <!-- BACKEND -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <div class="skill-cat-icon">
-                <i class="fa-solid fa-server"></i>
-              </div>
-              <h3 class="skill-cat-title">Backend</h3>
-            </div>
-            <div class="skill-pills-wrap">
-              <span class="skill-pill"><i class="fa-brands fa-python" style="color: #3776AB;"></i> Python</span>
-              <span class="skill-pill"><i class="fa-solid fa-network-wired" style="color: #7047F5;"></i> REST APIs</span>
-            </div>
+          <!-- Col 3: Backend -->
+          <div class="skills-retro-col">
+            <h3 class="retro-col-title">Backend</h3>
+            <ul class="retro-skills-list">
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>Django</li>
+              <li>REST APIs</li>
+              <li>Flask</li>
+              <li>MySQL / PostgreSQL</li>
+            </ul>
           </div>
 
-          <!-- DATABASE -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <div class="skill-cat-icon">
-                <i class="fa-solid fa-database"></i>
-              </div>
-              <h3 class="skill-cat-title">Database</h3>
-            </div>
-            <div class="skill-pills-wrap">
-              <span class="skill-pill"><i class="fa-solid fa-table" style="color: #00758F;"></i> SQL</span>
-              <span class="skill-pill"><i class="fa-solid fa-fire" style="color: #FFCA28;"></i> Firebase</span>
-              <span class="skill-pill"><i class="fa-solid fa-cloud" style="color: #7047F5;"></i> Cloud DBMS</span>
-            </div>
+          <!-- Col 4: Tools & Cloud -->
+          <div class="skills-retro-col">
+            <h3 class="retro-col-title">Tools &amp; Cloud</h3>
+            <ul class="retro-skills-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Docker</li>
+              <li>Figma</li>
+              <li>VS Code</li>
+              <li>AWS &amp; Cloud</li>
+            </ul>
           </div>
-
-          <!-- AI & DATA SCIENCE -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <div class="skill-cat-icon">
-                <i class="fa-solid fa-brain"></i>
-              </div>
-              <h3 class="skill-cat-title">AI &amp; Data Science</h3>
-            </div>
-            <div class="skill-pills-wrap">
-              <span class="skill-pill"><i class="fa-solid fa-robot" style="color: #7047F5;"></i> Artificial Intelligence</span>
-              <span class="skill-pill"><i class="fa-solid fa-chart-line" style="color: #8B5CF6;"></i> Machine Learning</span>
-              <span class="skill-pill"><i class="fa-solid fa-cubes" style="color: #150458;"></i> Pandas</span>
-              <span class="skill-pill"><i class="fa-solid fa-calculator" style="color: #013243;"></i> NumPy</span>
-            </div>
-          </div>
-
-          <!-- DATA ANALYTICS -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <div class="skill-cat-icon">
-                <i class="fa-solid fa-chart-pie"></i>
-              </div>
-              <h3 class="skill-cat-title">Data Analytics</h3>
-            </div>
-            <div class="skill-pills-wrap">
-              <span class="skill-pill"><i class="fa-solid fa-chart-simple" style="color: #F2C811;"></i> Power BI</span>
-              <span class="skill-pill"><i class="fa-solid fa-file-excel" style="color: #107C41;"></i> Microsoft Excel</span>
-              <span class="skill-pill"><i class="fa-solid fa-chart-area" style="color: #E97627;"></i> Tableau</span>
-              <span class="skill-pill"><i class="fa-solid fa-book-bookmark" style="color: #F37626;"></i> Jupyter Notebook</span>
-              <span class="skill-pill"><i class="fa-solid fa-cloud" style="color: #F9AB00;"></i> Google Colab</span>
-            </div>
-          </div>
-
-          <!-- API & INTEGRATION -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <div class="skill-cat-icon">
-                <i class="fa-solid fa-plug"></i>
-              </div>
-              <h3 class="skill-cat-title">API &amp; Integration</h3>
-            </div>
-            <div class="skill-pills-wrap">
-              <span class="skill-pill"><i class="fa-solid fa-link" style="color: #7047F5;"></i> REST API</span>
-              <span class="skill-pill"><i class="fa-solid fa-fire" style="color: #FFCA28;"></i> Firebase</span>
-              <span class="skill-pill"><i class="fa-solid fa-credit-card" style="color: #0C2340;"></i> Razorpay</span>
-            </div>
-          </div>
-
-          <!-- SOFTWARE TESTING -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <div class="skill-cat-icon">
-                <i class="fa-solid fa-vial-circle-check"></i>
-              </div>
-              <h3 class="skill-cat-title">Software Testing</h3>
-            </div>
-            <div class="skill-pills-wrap">
-              <span class="skill-pill"><i class="fa-solid fa-check-double" style="color: #10B981;"></i> Functional Testing</span>
-              <span class="skill-pill"><i class="fa-solid fa-bolt" style="color: #F59E0B;"></i> API Testing</span>
-              <span class="skill-pill"><i class="fa-solid fa-gauge-high" style="color: #EF4444;"></i> Performance Testing</span>
-              <span class="skill-pill"><i class="fa-solid fa-weight-scale" style="color: #8B5CF6;"></i> Load Testing</span>
-              <span class="skill-pill"><i class="fa-solid fa-file-lines" style="color: #7047F5;"></i> Test Case Design</span>
-              <span class="skill-pill"><i class="fa-solid fa-bug" style="color: #DC2626;"></i> Bug Reporting</span>
-            </div>
-          </div>
-
-          <!-- TOOLS -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <div class="skill-cat-icon">
-                <i class="fa-solid fa-toolbox"></i>
-              </div>
-              <h3 class="skill-cat-title">Tools &amp; DevOps</h3>
-            </div>
-            <div class="skill-pills-wrap">
-              <span class="skill-pill"><i class="fa-solid fa-gauge" style="color: #D22128;"></i> Apache JMeter</span>
-              <span class="skill-pill"><i class="fa-solid fa-stopwatch" style="color: #7D64FF;"></i> k6</span>
-              <span class="skill-pill"><i class="fa-brands fa-git-alt" style="color: #F05032;"></i> Git</span>
-              <span class="skill-pill"><i class="fa-brands fa-github" style="color: #181717;"></i> GitHub</span>
-              <span class="skill-pill"><i class="fa-solid fa-code" style="color: #007ACC;"></i> VS Code</span>
-            </div>
-          </div>
-
         </div>
       </div>
     </section>
@@ -2700,112 +2036,41 @@
     <!-- ======================================================================
          10. CONTACT SECTION
          ====================================================================== -->
-    <section class="section-wrapper section-bg-light" id="contact">
+    <section class="section-wrapper work-with-me-section" id="contact">
       <div class="container">
-        <div class="section-header">
-          <span class="badge-tag">
-            <i class="fa-regular fa-paper-plane"></i>
-            Get in Touch
-          </span>
-          <h2 class="section-title">
-            LET'S BUILD SOMETHING <span class="highlight-text">AMAZING TOGETHER.</span>
-          </h2>
-          <p class="section-subtitle">
-            I'm always interested in connecting with people, exploring opportunities and working on innovative technology projects.
+        <div class="work-with-me-card">
+          <!-- Decorative star accent -->
+          <svg class="contact-sparkle" viewBox="0 0 32 32" fill="#E08E3B" aria-hidden="true">
+            <path d="M16 0 L19 13 L32 16 L19 19 L16 32 L13 19 L0 16 L13 13 Z"/>
+          </svg>
+
+          <h2 class="section-title-retro">Work With Me</h2>
+          <p class="text-center" style="color: #64748B; font-size: 0.95rem; margin-bottom: 2rem;">
+            Have a project or idea? Let's build something exceptional together.
           </p>
-        </div>
 
-        <div class="contact-hub-wrapper">
-          <!-- Client Projects Inquiries Highlight -->
-          <div class="client-contact-highlight">
-            <div class="client-highlight-left">
-              <div class="client-highlight-icon">
-                <i class="fa-solid fa-handshake"></i>
-              </div>
-              <div>
-                <div class="client-highlight-title">Looking to Build a Project for Your Business?</div>
-                <div class="client-highlight-desc">I am actively accepting custom development projects, MVP builds, and consulting engagements. Connect via WhatsApp or email for a swift consultation within 24 hours.</div>
-              </div>
+          <form class="retro-contact-form" onsubmit="event.preventDefault(); window.location.href='mailto:kamaleshganesh6726@gmail.com?subject=Project%20Inquiry%20from%20' + encodeURIComponent(document.getElementById('retroName').value) + '&body=' + encodeURIComponent(document.getElementById('retroDetails').value);">
+            <div class="retro-form-group">
+              <input type="text" id="retroName" class="retro-input" placeholder="Your Name" required>
             </div>
-            <a href="https://wa.me/918300113008?text=Hello%20Kamalesh,%20I'd%20like%20to%20discuss%20a%20client%20project..." target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-sm" style="white-space: nowrap;">
-              <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+            <div class="retro-form-group">
+              <input type="email" id="retroEmail" class="retro-input" placeholder="Your Email" required>
+            </div>
+            <div class="retro-form-group">
+              <textarea id="retroDetails" class="retro-input" rows="4" placeholder="Project Details" required style="resize: vertical;"></textarea>
+            </div>
+            <button type="submit" class="btn btn-mustard-pill btn-submit-retro">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane" style="margin-left: 0.4rem;"></i>
+            </button>
+          </form>
+
+          <!-- Direct WhatsApp trigger -->
+          <div style="text-align: center; margin-top: 1.5rem;">
+            <a href="https://wa.me/918300113008?text=Hello%20Kamalesh,%20I'd%20like%20to%20work%20with%20you%20on%20a%20project..." target="_blank" rel="noopener noreferrer" style="color: #059669; font-size: 0.88rem; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem;">
+              <i class="fa-brands fa-whatsapp" style="font-size: 1.1rem;"></i>
+              <span>Or chat directly on WhatsApp &rarr;</span>
             </a>
-          </div>
-          <!-- 4 Quick Info Contact Cards Grid -->
-          <div class="contact-cards-grid">
-            <!-- Name & Title -->
-            <div class="contact-card-item">
-              <div class="contact-card-icon">
-                <i class="fa-solid fa-user-tie"></i>
-              </div>
-              <div>
-                <div class="contact-card-label">Developer &amp; Founder</div>
-                <div class="contact-card-value">Kamalesh Ganesh</div>
-              </div>
-            </div>
-
-            <!-- Location -->
-            <div class="contact-card-item">
-              <div class="contact-card-icon">
-                <i class="fa-solid fa-location-dot"></i>
-              </div>
-              <div>
-                <div class="contact-card-label">Location</div>
-                <div class="contact-card-value">Chennai, Tamil Nadu, India</div>
-              </div>
-            </div>
-
-            <!-- Email -->
-            <a href="mailto:kamaleshganesh6726@gmail.com" class="contact-card-item" aria-label="Send Direct Email">
-              <div class="contact-card-icon">
-                <i class="fa-solid fa-envelope"></i>
-              </div>
-              <div>
-                <div class="contact-card-label">Direct Email</div>
-                <div class="contact-card-value">kamaleshganesh6726@gmail.com</div>
-              </div>
-            </a>
-
-            <!-- Phone -->
-            <a href="tel:+918300113008" class="contact-card-item" aria-label="Direct Phone Call">
-              <div class="contact-card-icon">
-                <i class="fa-solid fa-phone"></i>
-              </div>
-              <div>
-                <div class="contact-card-label">Direct Phone</div>
-                <div class="contact-card-value">+91 8300113008</div>
-              </div>
-            </a>
-          </div>
-
-          <!-- Direct Connect Actions Banner -->
-          <div class="contact-actions-banner">
-            <h3 class="contact-actions-title">Fast Ways to Reach Me</h3>
-            <p class="contact-actions-subtitle">
-              Feel free to send an email, explore my professional profiles, or drop a quick WhatsApp message.
-            </p>
-            <div class="contact-fast-buttons">
-              <a href="mailto:kamaleshganesh6726@gmail.com" class="btn btn-primary">
-                <i class="fa-solid fa-envelope"></i>
-                <span>Send Email</span>
-              </a>
-              <a href="Kamalesh-Ganesh-Resume.pdf" target="_blank" download="Kamalesh-Ganesh-Resume.pdf" class="btn btn-secondary">
-                <i class="fa-solid fa-file-arrow-down"></i>
-                <span>Download Resume</span>
-              </a>
-              <a href="https://linkedin.com/in/kamalesh-ganesh-9b8b05329" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                <i class="fa-brands fa-linkedin"></i>
-                <span>LinkedIn</span>
-              </a>
-              <a href="https://github.com/Kamalesh6726" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                <i class="fa-brands fa-github"></i>
-                <span>GitHub</span>
-              </a>
-              <a href="https://wa.me/918300113008" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
-                <i class="fa-brands fa-whatsapp"></i>
-                <span>WhatsApp</span>
-              </a>
-            </div>
           </div>
         </div>
       </div>
@@ -2842,49 +2107,18 @@
   <!-- ======================================================================
        12. FOOTER
        ====================================================================== -->
-  <footer class="footer">
-    <div class="container footer-container">
-      <div class="footer-brand">
-        <a href="#hero" aria-label="Kamalesh Ganesh Home" class="footer-brand-link">
-          <img src="images/logo.png" alt="KG Logo" class="footer-brand-logo" onerror="this.onerror=null; this.src='public/images/logo.png';">
-        </a>
-        <div class="footer-brand-name">KAMALESH GANESH</div>
-      </div>
-      <p class="footer-tagline">Building ideas into intelligent solutions.</p>
-
-      <div class="footer-social-row">
-        <a href="https://linkedin.com/in/kamalesh-ganesh-9b8b05329" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="LinkedIn" aria-label="LinkedIn">
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-        <a href="https://github.com/Kamalesh6726" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="GitHub" aria-label="GitHub">
-          <i class="fa-brands fa-github"></i>
-        </a>
-        <a href="mailto:kamaleshganesh6726@gmail.com" class="footer-social-link" title="Email" aria-label="Email">
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-        <a href="https://wa.me/918300113008" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="WhatsApp" aria-label="WhatsApp">
-          <i class="fa-brands fa-whatsapp"></i>
-        </a>
-      </div>
-
-      <nav class="footer-nav-links" aria-label="Footer Navigation">
+  <footer class="retro-footer">
+    <div class="container retro-footer-inner">
+      <div class="retro-footer-nav">
         <a href="#hero">Home</a>
         <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#certifications">Certifications</a>
+        <a href="#client-services">Client Work</a>
         <a href="#contact">Contact</a>
-        <a href="Kamalesh-Ganesh-Resume.pdf" target="_blank" download="Kamalesh-Ganesh-Resume.pdf">Resume PDF</a>
-      </nav>
-
-      <div class="footer-divider"></div>
-
-      <p class="footer-copyright">
-        Copyright &copy; 2026 Kamalesh Ganesh. All Rights Reserved.
-      </p>
+      </div>
+      <div class="retro-footer-copy">
+        &copy; 2026 Kamalesh Ganesh. Built with precision and passion.
+      </div>
     </div>
   </footer>
 
