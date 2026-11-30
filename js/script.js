@@ -236,46 +236,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Comprehensive Project Data Dictionary
   // ------------------------------------------------------------------------
   const projectDatabase = {
-    'thermal-biller': {
-      title: 'Nayaruvi Thermal Biller',
-      category: 'Client Solution | Hardware Logic',
-      role: 'Frontend Logic & Print Engineering',
-      description: 'A specialized logistics web app designed for 58mm thermal printers. Features automatic Net Weight calculation (Full vs Empty), live receipt preview, and exact CSS print queries.',
-      keyPoints: ['Engineered pixel-perfect CSS `@media print` rules specifically calibrated for 58mm narrow thermal roll paper.', 'Built automatic tare and gross weight mathematics (Full Weight minus Empty Tare = Net Payload) with instant validation.', 'Created live on-screen receipt visualizer providing an identical preview of the physical thermal output prior to printing.', 'Zero driver installation required: works seamlessly across standard USB and Bluetooth thermal receipt printers via browser print APIs.'],
-      tags: ['JavaScript', 'CSS Print Media', 'Thermal Logic', 'DOM Manipulation'],
-      github: '#',
-      hasCaseStudy: false
-    },
-    'medilong-system': {
-      title: 'MediLong — Hospital System',
-      category: 'Client Solution | Health Systems',
-      role: 'Full Stack Developer & Founder',
-      description: 'A comprehensive hospital management ecosystem including Admin, Doctor, Patient, and Reception portals. Supports token systems, ambulances, billing, and pharmacy.',
-      keyPoints: ['Engineered multi-role hospital ecosystem supporting 4 dedicated portals: Admin, Doctor, Patient, and Reception.', 'Built live outpatient token queue system with screen display and instant SMS/token updates.', 'Integrated billing, laboratory test dispatch, pharmaceutical stock monitoring, and emergency ambulance routing.', 'Designed HIPAA-conscious database structures ensuring patient medical history confidentiality.'],
-      tags: ['PHP', 'MySQL', 'JavaScript', 'Portals'],
-      github: '#',
-      hasCaseStudy: false
-    },
-    'skill-vault': {
-      title: 'Skill Vault — Job Search Portal',
-      category: 'Client Solution | HR & Careers',
-      role: 'Full Stack Developer',
-      description: 'Built the architecture and user interface for an interactive job search portal with clean listings, applicant management, and advanced candidate filtering.',
-      keyPoints: ['Engineered candidate search portal with dynamic multi-facet filtering (location, salary range, experience, tech stack).', 'Designed clean employer dashboard to post job requisitions, review incoming resumes, and update applicant statuses.', 'Implemented responsive candidate application flows with instant resume upload and confirmation notifications.', 'Optimized for high-speed search and mobile responsiveness across all devices.'],
-      tags: ['HTML', 'CSS', 'JavaScript', 'Backend API'],
-      github: '#',
-      hasCaseStudy: false
-    },
-    'nayaruvi-tune': {
-      title: 'Nayaruvi Tune — Premium Music Platform',
-      category: 'Client Solution | Media & Streaming',
-      role: 'Frontend & Cloud Audio Integrator',
-      description: 'A sophisticated, ad-free music streaming companion designed for seamless listening. Features an immersive interface, background playback, and cloud audio syncing.',
-      keyPoints: ['Architected modern dark-mode music streaming player with album artwork rendering and audio visualization waves.', 'Engineered background audio playback capabilities with media session API integration (lock screen controls).', 'Implemented cloud audio playlist syncing and offline caching via Progressive Web App technology.', 'Guaranteed 100% ad-free, distraction-free acoustic experience with lossless streaming.'],
-      tags: ['Cloud Audio', 'Ad-Free', 'Background Play', 'PWA'],
-      github: '#',
-      hasCaseStudy: false
-    },
     'ngo-donation': {
       title: 'NGO Food Donation Platform',
       category: 'Client Solution | Social Impact',
