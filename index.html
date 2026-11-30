@@ -2044,31 +2044,93 @@
             <path d="M16 0 L19 13 L32 16 L19 19 L16 32 L13 19 L0 16 L13 13 Z"/>
           </svg>
 
-          <h2 class="section-title-retro">Work With Me</h2>
-          <p class="text-center" style="color: #64748B; font-size: 0.95rem; margin-bottom: 2rem;">
+          <h2 class="section-title-retro" style="margin-bottom: 0.5rem;">Work With Me</h2>
+          <p class="text-center" style="color: #586153; font-size: 0.95rem; margin-bottom: 1.85rem;">
             Have a project or idea? Let's build something exceptional together.
           </p>
 
-          <form class="retro-contact-form" onsubmit="event.preventDefault(); window.location.href='mailto:kamaleshganesh6726@gmail.com?subject=Project%20Inquiry%20from%20' + encodeURIComponent(document.getElementById('retroName').value) + '&body=' + encodeURIComponent(document.getElementById('retroDetails').value);">
-            <div class="retro-form-group">
-              <input type="text" id="retroName" class="retro-input" placeholder="Your Name" required>
+          <!-- Full Working Client Inquiry Form -->
+          <form class="retro-contact-form" id="workWithMeForm">
+            <div class="retro-error-banner" id="retroErrorBanner" role="alert"></div>
+
+            <div class="retro-form-row-2">
+              <div class="retro-form-group">
+                <input type="text" id="retroName" name="name" class="retro-input" placeholder="Your Name *" required>
+              </div>
+              <div class="retro-form-group">
+                <input type="email" id="retroEmail" name="email" class="retro-input" placeholder="Your Email *" required>
+              </div>
             </div>
-            <div class="retro-form-group">
-              <input type="email" id="retroEmail" class="retro-input" placeholder="Your Email" required>
+
+            <div class="retro-form-row-2">
+              <div class="retro-form-group">
+                <select id="retroType" name="project_type" class="retro-input retro-select" aria-label="Project Type">
+                  <option value="Web & Cloud Application">Web &amp; Cloud Application</option>
+                  <option value="Automation & Bots">Automation &amp; Bots</option>
+                  <option value="Mobile App / PWA">Mobile App / PWA</option>
+                  <option value="Hardware & POS System">Hardware &amp; POS System</option>
+                  <option value="AI Integration / Custom Software">AI Integration / Custom Software</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+              <div class="retro-form-group">
+                <select id="retroTimeline" name="timeline" class="retro-input retro-select" aria-label="Estimated Timeline">
+                  <option value="Standard (2–4 Weeks)">Timeline: 2–4 Weeks</option>
+                  <option value="Urgent (1–2 Weeks)">Urgent: 1–2 Weeks</option>
+                  <option value="Flexible (1–2 Months)">Flexible: 1–2 Months</option>
+                </select>
+              </div>
             </div>
+
             <div class="retro-form-group">
-              <textarea id="retroDetails" class="retro-input" rows="4" placeholder="Project Details" required style="resize: vertical;"></textarea>
+              <textarea id="retroDetails" name="message" class="retro-input retro-textarea" rows="4" placeholder="Project Details (Goals, features, or ideas) *" required style="resize: vertical;"></textarea>
             </div>
-            <button type="submit" class="btn btn-mustard-pill btn-submit-retro">
-              <span>Send Message</span>
-              <i class="fa-solid fa-paper-plane" style="margin-left: 0.4rem;"></i>
-            </button>
+
+            <div class="retro-form-actions">
+              <button type="submit" id="retroSubmitBtn" class="btn btn-mustard-pill btn-submit-retro">
+                <span id="retroSubmitText">Send Message</span>
+                <i class="fa-solid fa-paper-plane" id="retroSubmitIcon"></i>
+              </button>
+              <a href="https://wa.me/918300113008?text=Hello%20Kamalesh,%20I'd%20like%20to%20work%20with%20you%20on%20a%20project..." id="retroWhatsAppBtn" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-retro">
+                <i class="fa-brands fa-whatsapp" style="font-size: 1.15rem;"></i>
+                <span>Send via WhatsApp</span>
+              </a>
+            </div>
           </form>
 
-          <!-- Direct WhatsApp trigger -->
-          <div style="text-align: center; margin-top: 1.5rem;">
-            <a href="https://wa.me/918300113008?text=Hello%20Kamalesh,%20I'd%20like%20to%20work%20with%20you%20on%20a%20project..." target="_blank" rel="noopener noreferrer" style="color: #059669; font-size: 0.88rem; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem;">
-              <i class="fa-brands fa-whatsapp" style="font-size: 1.1rem;"></i>
+          <!-- Success Confirmation State -->
+          <div class="retro-success-box" id="retroSuccessBox" role="status">
+            <div class="retro-success-icon">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="retro-success-title">Inquiry Sent Successfully!</h3>
+            <p class="retro-success-desc" id="retroSuccessDesc">
+              Thank you for reaching out! Your project details have been sent directly to Kamalesh Ganesh. Expect a response within 24 hours.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center;">
+              <button type="button" id="retroResetBtn" class="btn btn-mustard-pill">
+                <i class="fa-solid fa-rotate-left"></i>
+                <span>Send Another Message</span>
+              </button>
+              <a href="https://wa.me/918300113008?text=Hello%20Kamalesh,%20I%20just%20submitted%20my%20project%20inquiry%20on%20your%20portfolio!" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-retro" style="padding: 0.65rem 1.35rem !important;">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Also Chat on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Contact & Copy Email Strip -->
+          <div class="retro-quick-contact-bar">
+            <button type="button" class="retro-quick-pill" id="copyEmailPill" title="Copy Email Address">
+              <i class="fa-solid fa-copy"></i>
+              <span id="copyEmailText">kamaleshganesh6726@gmail.com</span>
+            </button>
+            <a href="tel:+918300113008" class="retro-quick-pill" title="Call Direct">
+              <i class="fa-solid fa-phone"></i>
+              <span>+91 8300113008</span>
+            </a>
+            <a href="https://wa.me/918300113008?text=Hello%20Kamalesh,%20I'd%20like%20to%20work%20with%20you%20on%20a%20project..." id="directWaTextLink" target="_blank" rel="noopener noreferrer" class="retro-quick-pill" style="color: #059669; border-color: rgba(16, 185, 129, 0.3);">
+              <i class="fa-brands fa-whatsapp" style="color: #10B981;"></i>
               <span>Or chat directly on WhatsApp &rarr;</span>
             </a>
           </div>

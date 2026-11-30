@@ -1197,4 +1197,136 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   console.log('🚀 Kamalesh Ganesh Portfolio initialized successfully.');
+
+
+  // ------------------------------------------------------------------------
+  // Full Working "Work With Me" Client Inquiry Handler
+  // ------------------------------------------------------------------------
+  const workWithMeForm = document.getElementById('workWithMeForm');
+  const retroSubmitBtn = document.getElementById('retroSubmitBtn');
+  const retroSubmitText = document.getElementById('retroSubmitText');
+  const retroSubmitIcon = document.getElementById('retroSubmitIcon');
+  const retroErrorBanner = document.getElementById('retroErrorBanner');
+  const retroSuccessBox = document.getElementById('retroSuccessBox');
+  const retroSuccessDesc = document.getElementById('retroSuccessDesc');
+  const retroResetBtn = document.getElementById('retroResetBtn');
+  const retroWhatsAppBtn = document.getElementById('retroWhatsAppBtn');
+  const copyEmailPill = document.getElementById('copyEmailPill');
+  const copyEmailText = document.getElementById('copyEmailText');
+
+  function buildWhatsAppUrl() {
+    const name = (document.getElementById('retroName')?.value || '').trim();
+    const email = (document.getElementById('retroEmail')?.value || '').trim();
+    const type = (document.getElementById('retroType')?.value || '').trim();
+    const timeline = (document.getElementById('retroTimeline')?.value || '').trim();
+    const details = (document.getElementById('retroDetails')?.value || '').trim();
+
+    if (!name && !details) {
+      return "https://wa.me/918300113008?text=Hello%20Kamalesh,%20I'd%20like%20to%20work%20with%20you%20on%20a%20project...";
+    }
+
+    let msg = "Hello Kamalesh, I'd like to work with you on a project!\n\n";
+    if (name) msg += `*Name:* ${name}\n`;
+    if (email) msg += `*Email:* ${email}\n`;
+    if (type) msg += `*Project Type:* ${type}\n`;
+    if (timeline) msg += `*Timeline:* ${timeline}\n`;
+    if (details) msg += `*Details:* ${details}`;
+
+    return `https://wa.me/918300113008?text=${encodeURIComponent(msg)}`;
+  }
+
+  if (retroWhatsAppBtn) {
+    retroWhatsAppBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.open(buildWhatsAppUrl(), '_blank', 'noopener,noreferrer');
+    });
+  }
+
+  if (copyEmailPill && copyEmailText) {
+    copyEmailPill.addEventListener('click', () => {
+      const emailAddr = 'kamaleshganesh6726@gmail.com';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(emailAddr).then(() => {
+          copyEmailText.textContent = 'Copied Email!';
+          setTimeout(() => {
+            copyEmailText.textContent = emailAddr;
+          }, 2200);
+        });
+      }
+    });
+  }
+
+  if (workWithMeForm) {
+    workWithMeForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById('retroName').value.trim();
+      const email = document.getElementById('retroEmail').value.trim();
+      const projectType = document.getElementById('retroType').value;
+      const timeline = document.getElementById('retroTimeline').value;
+      const details = document.getElementById('retroDetails').value.trim();
+
+      if (!name || !email || !details) return;
+
+      if (retroErrorBanner) {
+        retroErrorBanner.classList.remove('active');
+        retroErrorBanner.textContent = '';
+      }
+
+      // Loading state
+      retroSubmitBtn.disabled = true;
+      retroSubmitText.textContent = 'Sending...';
+      retroSubmitIcon.className = 'fa-solid fa-spinner fa-spin';
+
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/kamaleshganesh6726@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            name: name,
+            email: email,
+            project_type: projectType,
+            timeline: timeline,
+            message: details,
+            _subject: `New Client Project Inquiry: ${projectType} from ${name}`,
+            _template: 'table'
+          })
+        });
+
+        const result = await response.json();
+
+        if (response.ok && (result.success === 'true' || result.success === true)) {
+          workWithMeForm.style.display = 'none';
+          if (retroSuccessDesc) {
+            retroSuccessDesc.textContent = `Thank you, ${name}! Your "${projectType}" inquiry (${timeline}) has been sent directly to Kamalesh Ganesh. You will receive a reply at ${email} within 24 hours.`;
+          }
+          if (retroSuccessBox) retroSuccessBox.classList.add('active');
+        } else {
+          throw new Error(result.message || 'Submission could not be completed.');
+        }
+      } catch (err) {
+        // Fallback: Show friendly options to send via Mail app or WhatsApp
+        if (retroErrorBanner) {
+          retroErrorBanner.innerHTML = `Direct submission unavailable right now. Please click <strong>Send via WhatsApp</strong> or <a href="mailto:kamaleshganesh6726@gmail.com?subject=${encodeURIComponent('Project Inquiry: ' + projectType + ' from ' + name)}&body=${encodeURIComponent(details + '\n\nFrom: ' + name + ' (' + email + ')')}" style="color:#B91C1C;text-decoration:underline;">open your Email App</a>.`;
+          retroErrorBanner.classList.add('active');
+        }
+      } finally {
+        retroSubmitBtn.disabled = false;
+        retroSubmitText.textContent = 'Send Message';
+        retroSubmitIcon.className = 'fa-solid fa-paper-plane';
+      }
+    });
+  }
+
+  if (retroResetBtn && workWithMeForm && retroSuccessBox) {
+    retroResetBtn.addEventListener('click', () => {
+      workWithMeForm.reset();
+      retroSuccessBox.classList.remove('active');
+      workWithMeForm.style.display = 'flex';
+    });
+  }
+
 });
